@@ -154,4 +154,26 @@
             font-size: 10vw;
         }
     }
+
+    /* Portrait phones: full-width readable card over the artwork */
+    @media (orientation: portrait) {
+        #text, #text2 {
+            left: 6vw;
+            width: 88vw;
+            font-size: 4.3vw;
+            line-height: 1.65;
+            padding: 5vw 6vw;
+            border-radius: 4vw;
+            background: rgba(255, 255, 255, 0.72);
+            box-shadow: 0 1vw 4vw rgba(0, 60, 70, 0.15);
+        }
+        #text {
+            top: 28vw;
+        }
+        #text2 {
+            top: 145vw;
+            padding-bottom: 5vw;
+            margin-bottom: 15vw;
+        }
+    }
 </style>

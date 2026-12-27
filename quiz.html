@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="แบบทดสอบความรู้เรื่องปะการัง จากเว็บไซต์ ถ้าปะการังหายไป...">
+  <meta property="og:title" content="แบบทดสอบ: ถ้าปะการังหายไป...">
+  <meta property="og:description" content="คุณรู้จักปะการังดีแค่ไหน? ลองทำแบบทดสอบ 10 ข้อ">
+  <meta property="og:image" content="https://ifcoralisgone.netlify.app/og-image.jpg">
+  <meta property="og:url" content="https://ifcoralisgone.netlify.app/quiz.html">
+  <title>แบบทดสอบ: ถ้าปะการังหายไป...</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #1f4d55;
+      --teal: #387079;
+      --accent: #17bba7;
+      --accent-dark: #0f8f80;
+      --coral: #f26b38;
+      --ok: #1e9e6a;
+      --ok-bg: #e3f6ee;
+      --bad: #d9534f;
+      --bad-bg: #fbe9e8;
+      --card: rgba(255, 255, 255, 0.86);
+      --line: rgba(56, 112, 121, 0.18);
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; }
+    body {
+      font-family: 'Prompt', sans-serif;
+      font-weight: 300;
+      color: var(--ink);
+      background: #a9e2e0 url("ทรายเดสทอป+โทรศัพ/ทรายเดสทอปJPG.webp") center / cover fixed;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 24px 16px 40px;
+    }
+    .deco {
+      position: fixed;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.9;
+    }
+    .deco.turtle { width: min(22vw, 200px); right: 2vw; bottom: 3vh; }
+    .deco.fish { width: min(18vw, 160px); left: 3vw; top: 12vh; }
+    @media (max-width: 700px) { .deco { display: none; } }
+
+    header, main, footer { position: relative; z-index: 1; width: 100%; max-width: 640px; }
+    header { text-align: center; margin-bottom: 16px; }
+    header a.home { color: var(--teal); font-size: 14px; text-decoration: none; }
+    header a.home:hover { text-decoration: underline; }
+    h1 { font-weight: 600; font-size: clamp(24px, 5vw, 34px); margin: 8px 0 4px; color: #6b2e1f; }
+    h1 span { color: var(--coral); }
+    header p { margin: 0; color: var(--teal); }
+
+    .card {
+      background: var(--card);
+      border-radius: 20px;
+      padding: clamp(20px, 4vw, 32px);
+      box-shadow: 0 8px 30px rgba(0, 60, 70, 0.15);
+      backdrop-filter: blur(2px);
+    }
+    .progress { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; font-size: 14px; color: var(--teal); }
+    .bar { flex: 1; height: 8px; background: var(--line); border-radius: 99px; overflow: hidden; }
+    .bar > i { display: block; height: 100%; width: 0; background: var(--accent); border-radius: 99px; transition: width .35s ease; }
+
+    .question { font-size: clamp(18px, 3.6vw, 22px); font-weight: 500; line-height: 1.5; margin: 0 0 18px; }
+    .options { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+    .options button {
+      width: 100%;
+      text-align: left;
+      font: inherit;
+      font-size: 16px;
+      line-height: 1.45;
+      color: var(--ink);
+      background: #fff;
+      border: 2px solid var(--line);
+      border-radius: 14px;
+      padding: 12px 16px;
+      cursor: pointer;
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      transition: border-color .15s, background .15s, transform .1s;
+    }
+    .options button .key {
+      flex: 0 0 28px; height: 28px; border-radius: 50%;
+      display: inline-flex; align-items: center; justify-content: center;
+      background: var(--line); font-weight: 500; font-size: 14px;
+    }
+    .options button:hover:not(:disabled) { border-color: var(--accent); }
+    .options button:active:not(:disabled) { transform: scale(.99); }
+    .options button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+    .options button:disabled { cursor: default; }
+    .options button.correct { border-color: var(--ok); background: var(--ok-bg); }
+    .options button.correct .key { background: var(--ok); color: #fff; }
+    .options button.wrong { border-color: var(--bad); background: var(--bad-bg); }
+    .options button.wrong .key { background: var(--bad); color: #fff; }
+    .options button.dim { opacity: .55; }
+
+    .feedback { margin-top: 18px; padding: 14px 16px; border-radius: 14px; line-height: 1.6; display: none; }
+    .feedback.show { display: block; }
+    .feedback.ok { background: var(--ok-bg); }
+    .feedback.bad { background: var(--bad-bg); }
+    .feedback strong { font-weight: 600; }
+    .feedback a { color: var(--accent-dark); }
+
+    .actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 18px; flex-wrap: wrap; }
+    .btn {
+      font: inherit; font-weight: 500; font-size: 16px;
+      border: 0; border-radius: 99px; padding: 12px 22px;
+      cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;
+      transition: background .15s, transform .1s;
+    }
+    .btn:active { transform: scale(.98); }
+    .btn:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+    .btn.primary { background: var(--accent); color: #fff; }
+    .btn.primary:hover { background: var(--accent-dark); }
+    .btn.ghost { background: #fff; color: var(--teal); border: 2px solid var(--line); }
+    .btn.ghost:hover { border-color: var(--accent); }
+    .btn[hidden] { display: none; }
+
+    /* result */
+    .result { text-align: center; }
+    .score { font-size: clamp(56px, 14vw, 88px); font-weight: 600; color: var(--accent-dark); line-height: 1; margin: 8px 0; }
+    .score small { font-size: .4em; color: var(--teal); font-weight: 500; }
+    .result h2 { font-weight: 500; font-size: clamp(20px, 4vw, 26px); margin: 8px 0; }
+    .result p { line-height: 1.7; margin: 8px 0; }
+    .review { text-align: left; margin: 20px 0 8px; padding: 0; list-style: none; display: grid; gap: 10px; }
+    .review li { background: #fff; border-radius: 14px; padding: 12px 14px; border-left: 5px solid var(--bad); line-height: 1.55; }
+    .review li b { font-weight: 500; }
+    .review li span { color: var(--ok); }
+    .pledge { margin-top: 18px; padding: 16px; border-radius: 14px; background: rgba(23, 187, 167, 0.1); text-align: left; }
+    .pledge h3 { margin: 0 0 6px; font-weight: 500; font-size: 18px; }
+    .pledge .links { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 10px; }
+    .result .actions { justify-content: center; }
+
+    footer { text-align: center; margin-top: 18px; font-size: 13px; color: var(--teal); }
+    footer a { color: var(--teal); }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <img class="deco fish" src="ฝูงปลาส้ม.webp" alt="">
+  <img class="deco turtle" src="เต่า.webp" alt="">
+
+  <header>
+    <a class="home" href="index.html">&larr; กลับหน้าแรก</a>
+    <h1>ถ้า<span>ปะการัง</span>หายไป?</h1>
+    <p>แบบทดสอบ 10 ข้อ คุณรู้จักปะการังดีแค่ไหน</p>
+  </header>
+
+  <main class="card" id="app" aria-live="polite">
+    <noscript>กรุณาเปิดใช้ JavaScript เพื่อทำแบบทดสอบ</noscript>
+  </main>
+
+  <footer>
+    เนื้อหาในแบบทดสอบมาจากข้อมูลในเว็บไซต์นี้ ·
+    <a href="touristConserve.html">ข้อปฏิบัตินักท่องเที่ยว</a> ·
+    <a href="fisherConserve.html">ข้อปฏิบัติชาวประมง</a>
+  </footer>
+
+  <script>
+    // Every answer comes from content already on this site; `src` links to where it appears.
+    const QUESTIONS = [
+      {
+        q: "ปะการังเป็นพืชหรือสัตว์?",
+        options: ["สัตว์ทะเลที่ไม่มีกระดูกสันหลัง", "พืชน้ำชนิดหนึ่ง", "หินที่เกิดขึ้นเองตามธรรมชาติ", "สาหร่ายทะเล"],
+        why: "ปะการังไม่ใช่พืช แต่เป็นสัตว์ทะเลที่ไม่มีกระดูกสันหลัง กินอาหารโดยใช้หนวดจับแพลงก์ตอนที่ล่องลอยในน้ำส่งเข้าปากซึ่งอยู่ตรงกลาง",
+        src: ["index.html", "หน้าแรก"]
+      },
+      {
+        q: "สีสันสวยงามของปะการังมาจากอะไร?",
+        options: ["สาหร่ายซูแซนเทลลีที่อาศัยอยู่ในปะการัง", "แร่ธาตุในน้ำทะเล", "แสงอาทิตย์ที่สะท้อนใต้น้ำ", "สีของทรายใต้ทะเล"],
+        why: "สีสันของปะการังมาจากสาหร่ายซูแซนเทลลี",
+        src: ["index.html", "หน้าแรก"]
+      },
+      {
+        q: "“ปะการังฟอกขาว” คืออะไร?",
+        options: ["เนื้อเยื่อปะการังสีซีดลง เพราะสูญเสียสาหร่ายซูแซนเทลลี", "ปะการังที่เพิ่งเกิดใหม่จึงยังไม่มีสี", "ปะการังที่ถูกทาสีขาวเพื่อการท่องเที่ยว", "ปะการังที่กำลังวางไข่"],
+        why: "ปะการังฟอกขาวคือปรากฏการณ์ที่เนื้อเยื่อปะการังสีซีดลงจากการสูญเสียสาหร่ายซูแซนเทลลี ปะการังเป็นระบบนิเวศที่อ่อนไหวมาก และกำลังตายจากภาวะโลกร้อน",
+        src: ["index.html", "หน้าแรก"]
+      },
+      {
+        q: "ข้อใด <u>ไม่ใช่</u> ประโยชน์ของแนวปะการัง?",
+        options: ["ทำให้น้ำทะเลจืดลง", "ช่วยลดความรุนแรงของคลื่นลมที่พัดเข้าฝั่ง", "เป็นบ้าน ที่วางไข่ และที่หลบภัยของสัตว์ทะเล", "ก่อกำเนิดหาดทรายขาวสะอาด"],
+        why: "แนวปะการังเป็นบ้านและแหล่งอาหารของสัตว์ทะเล ก่อกำเนิดหาดทรายขาว ลดความรุนแรงของคลื่นลมที่พัดเข้าฝั่ง และเป็นแหล่งท่องเที่ยว แต่ไม่ได้ทำให้น้ำทะเลจืดลง",
+        src: ["index.html", "หน้าแรก"]
+      },
+      {
+        q: "การระเบิดปลาส่งผลต่อแนวปะการังอย่างไร?",
+        options: ["ทำให้ปะการังหักพังและแตกสลาย เป็นการทำลายอย่างรุนแรง", "ไม่มีผล เพราะระเบิดโดนแค่ปลา", "ช่วยให้ปะการังเติบโตเร็วขึ้น", "ทำให้น้ำใสขึ้น ปะการังได้รับแสงมากขึ้น"],
+        why: "การระเบิดปลาทำให้ปะการังหักพังและแตกสลาย เป็นการทำลายปะการังอย่างรุนแรง ชาวประมงจึงไม่ควรใช้ระเบิดหรือสารพิษในการจับปลา",
+        src: ["game4.html", "เกมที่ 4"]
+      },
+      {
+        q: "ถ้าต้องจอดเรือบริเวณแนวปะการัง ควรทำอย่างไร?",
+        options: ["ใช้ทุ่นผูกเรือแทนการทิ้งสมอ", "ทิ้งสมอลงบนปะการังเพราะยึดได้แน่น", "ทิ้งสมอแล้วลากไปจนกว่าจะติด", "ดับเครื่องแล้วปล่อยเรือลอยไปเรื่อยๆ"],
+        why: "การทิ้งสมอเรือลงในแนวปะการังจะครูดทำลายปะการังให้แตกหักเป็นแนวยาว จึงควรใช้ทุ่นผูกเรือแทน",
+        src: ["game5.html", "เกมที่ 5"]
+      },
+      {
+        q: "ขยะที่เกิดขึ้นระหว่างออกเรือ ควรจัดการอย่างไร?",
+        options: ["เก็บไว้แล้วนำกลับมาทิ้งที่ฝั่ง", "ทิ้งลงทะเล เพราะคลื่นจะพัดไปเอง", "ทิ้งใกล้แนวปะการังให้ปลากิน", "ฝังไว้ในทรายใต้น้ำ"],
+        why: "การทิ้งขยะทำให้น้ำเน่าเสีย ส่งผลไปถึงปะการังและสัตว์ทะเลบริเวณนั้น จึงไม่ควรทิ้งของเสียลงทะเล ให้นำขยะมาทิ้งที่ฝั่ง",
+        src: ["game6.html", "เกมที่ 6"]
+      },
+      {
+        q: "ขณะดำน้ำดูปะการัง ข้อใดถูกต้อง?",
+        options: ["ระมัดระวังการใช้ตีนกบ ไม่ให้แตะต้องปะการัง", "ยืนพักบนปะการังได้ถ้าเหนื่อย", "เก็บเปลือกหอยกลับไปเป็นที่ระลึก", "ให้อาหารปลาเพื่อเรียกปลามาถ่ายรูป"],
+        why: "ตีนกบของนักดำน้ำมักเหยียบปะการังจนเสียหาย ควรระมัดระวังการใช้ตีนกบ อย่าเก็บเปลือกหอย และหลีกเลี่ยงการให้อาหารสัตว์ทะเล",
+        src: ["touristConserve.html", "ข้อปฏิบัติสำหรับนักท่องเที่ยว"]
+      },
+      {
+        q: "ควรเลือกครีมกันแดดแบบไหนเมื่อไปเที่ยวทะเล?",
+        options: ["ครีมที่ข้างหลอดมีคำว่า reef safe", "ครีมที่กันน้ำได้นานที่สุด", "ครีมที่มีกลิ่นหอมแรงที่สุด", "แบบไหนก็ได้ ไม่มีผลต่อปะการัง"],
+        why: "ควรเลือกใช้ครีมกันแดดที่ทำจากส่วนผสมที่ปลอดภัยต่อปะการัง หรือดูว่าข้างหลอดมีคำว่า reef safe (ปลอดภัยต่อปะการัง)",
+        src: ["touristConserve.html", "ข้อปฏิบัติสำหรับนักท่องเที่ยว"]
+      },
+      {
+        q: "ปะการังชนิดใดบอบบางและหักได้ง่าย ควรระวังไม่ให้เตะโดน?",
+        options: ["ปะการังเขากวาง", "ปะการังโขด", "ปะการังเคลือบ", "ปะการังเห็ด"],
+        why: "ปะการังเขากวางมีความบอบบางและหักได้ง่าย พบได้ทั่วไปในแนวปะการังน้ำตื้น ส่วนปะการังโขดทนทานต่อแรงคลื่นและภัยธรรมชาติได้ดี",
+        src: ["index.html", "หน้าแรก (ข้อมูลปะการังแต่ละชนิด)"]
+      }
+    ];
+
+    const app = document.getElementById("app");
+    const KEYS = ["ก", "ข", "ค", "ง"];
+    let i = 0, score = 0, wrong = [], order = [];
+
+    const shuffle = a => { a = a.slice(); for (let k = a.length - 1; k > 0; k--) { const j = Math.floor(Math.random() * (k + 1)); [a[k], a[j]] = [a[j], a[k]]; } return a; };
+    const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+    function render() {
+      const item = QUESTIONS[i];
+      order = shuffle(item.options.map((text, idx) => ({ text, correct: idx === 0 })));
+      app.innerHTML = `
+        <div class="progress">
+          <span>ข้อ ${i + 1} / ${QUESTIONS.length}</span>
+          <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="${QUESTIONS.length}" aria-valuenow="${i}"><i style="width:${(i / QUESTIONS.length) * 100}%"></i></div>
+        </div>
+        <h2 class="question" id="q">${item.q}</h2>
+        <ul class="options" aria-labelledby="q">
+          ${order.map((o, k) => `<li><button type="button" data-k="${k}"><span class="key">${KEYS[k]}</span><span>${esc(o.text)}</span></button></li>`).join("")}
+        </ul>
+        <div class="feedback" id="fb"></div>
+        <div class="actions"><button class="btn primary" id="next" hidden>${i + 1 < QUESTIONS.length ? "ข้อต่อไป &rarr;" : "ดูผลคะแนน"}</button></div>`;
+      app.querySelectorAll(".options button").forEach(b => b.addEventListener("click", () => answer(+b.dataset.k)));
+      document.getElementById("next").addEventListener("click", () => { i++; i < QUESTIONS.length ? render() : result(); });
+      app.querySelector(".options button").focus({ preventScroll: true });
+    }
+
+    function answer(k) {
+      const item = QUESTIONS[i];
+      const ok = order[k].correct;
+      if (ok) score++; else wrong.push(item);
+      app.querySelectorAll(".options button").forEach((b, idx) => {
+        b.disabled = true;
+        if (order[idx].correct) b.classList.add("correct");
+        else if (idx === k) b.classList.add("wrong");
+        else b.classList.add("dim");
+      });
+      const fb = document.getElementById("fb");
+      fb.className = "feedback show " + (ok ? "ok" : "bad");
+      fb.innerHTML = `<strong>${ok ? "ถูกต้อง!" : "ยังไม่ถูก"}</strong> ${esc(item.why)}<br><a href="${item.src[0]}">ดูเพิ่มเติม: ${esc(item.src[1])}</a>`;
+      const next = document.getElementById("next");
+      next.hidden = false;
+      next.focus({ preventScroll: true });
+      app.querySelector(".bar > i").style.width = ((i + 1) / QUESTIONS.length) * 100 + "%";
+    }
+
+    function result() {
+      const n = QUESTIONS.length;
+      const [title, msg] =
+        score === n ? ["ยอดเยี่ยม! คุณคือผู้พิทักษ์ปะการัง", "คุณเข้าใจทั้งความสำคัญของปะการังและวิธีดูแลแนวปะการังเป็นอย่างดี"] :
+        score >= 7 ? ["เก่งมาก!", "คุณรู้จักปะการังดีแล้ว ลองทบทวนข้อที่พลาดอีกนิด"] :
+        score >= 4 ? ["ดีแล้ว ไปต่ออีกนิด!", "ลองกลับไปเล่นเกมและอ่านข้อมูลในหน้าแรกอีกครั้ง แล้วกลับมาทำใหม่นะ"] :
+                     ["ลองใหม่อีกครั้งนะ", "ปะการังยังมีเรื่องให้เรียนรู้อีกเยอะ ลองเล่นเกมทั้ง 8 เกมแล้วกลับมาทำแบบทดสอบใหม่"];
+      app.innerHTML = `
+        <div class="result">
+          <div class="score">${score}<small> / ${n}</small></div>
+          <h2>${title}</h2>
+          <p>${msg}</p>
+          ${wrong.length ? `<ul class="review">${wrong.map(w => `<li><b>${w.q}</b><br>คำตอบ: <span>${esc(w.options[0])}</span></li>`).join("")}</ul>` : ""}
+          <div class="pledge">
+            <h3>ช่วยกันดูแลปะการัง</h3>
+            ปะการังที่ตายไปแล้วอาจใช้เวลาราว 25–30 ปีในการฟื้นฟูตัวเองตามธรรมชาติ ดูวิธีที่คุณช่วยได้:
+            <div class="links">
+              <a class="btn ghost" href="touristConserve.html">สำหรับนักท่องเที่ยว</a>
+              <a class="btn ghost" href="fisherConserve.html">สำหรับชาวประมงและนักเดินเรือ</a>
+            </div>
+          </div>
+          <div class="actions">
+            <button class="btn primary" id="again">ทำอีกครั้ง</button>
+            <a class="btn ghost" href="index.html">กลับหน้าแรก</a>
+            <a class="btn ghost" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fifcoralisgone.netlify.app%2Fquiz.html">แชร์</a>
+          </div>
+        </div>`;
+      document.getElementById("again").addEventListener("click", () => { i = 0; score = 0; wrong = []; render(); });
+      document.getElementById("again").focus({ preventScroll: true });
+    }
+
+    render();
+  </script>
+</body>
+</html>

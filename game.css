@@ -43,7 +43,8 @@ body {
   margin:calc(var(--u) * 3);
   transform:translateX(calc(var(--u) * 93));
 }
-#try {
+#try,
+#quiz-btn {
   margin-top:calc(var(--u) * -3);
   font-size:calc(var(--u) * 1.5);
   padding:calc(var(--u) * 1);
@@ -239,7 +240,8 @@ html {
     font-size: 11vw !important;
     padding: 3vw 0;
   }
-  html body #try {
+  html body #try,
+  html body #quiz-btn {
     transform: none;
     margin-top: 8vw;
     padding: 2.5vw 6vw;
@@ -268,4 +270,40 @@ html {
     font-size: 4vw;
     background: #fff;
   }
+}
+
+/* Phones held sideways: the screen is short, so size from the height too
+   and stack everything so the BACK link stays on screen without scrolling. */
+@media (orientation: landscape) and (max-height: 500px) {
+  :root {
+    --u: min(1vw, 1.9vh);
+  }
+  html body > div:has(> #box) {
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  html body #info {
+    transform: none;
+    padding: 0 calc(var(--u) * 7) !important;
+    margin-bottom: calc(var(--u) * 1.5);
+  }
+  html body .box {
+    height: auto;
+  }
+  html body #try,
+  html body #quiz-btn {
+    margin-top: calc(var(--u) * 2);
+  }
+  html body #back {
+    margin-top: calc(var(--u) * 1);
+  }
+}
+
+/* game8: link to the quiz next to "play again" */
+#quiz-btn {
+  margin-left: calc(var(--u) * 1.5);
+  color: #fff;
 }
