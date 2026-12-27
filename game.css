@@ -1,0 +1,244 @@
+/* Shared styles for game1-8. Page-specific layout stays in each game's <style>. */
+@import url('https://fonts.googleapis.com/css2?family=Prompt:wght@300&display=swap');
+html {
+  font-size:1vw;
+  overflow-x:hidden;
+}
+i {
+  cursor:pointer;
+}
+body {
+  height:100%;
+  overflow-x:hidden;
+  background-position:center;
+  background-repeat:no-repeat;
+  background-size:cover;
+  background-image:url(ทรายเดสทอป+โทรศัพ/ทรายเดสทอปJPG.webp);
+  font-family:'Prompt',sans-serif;
+  color:black;
+}
+.row {
+  padding:0px;
+  margin:0px;
+}
+.col-12 {
+  padding:0px;
+  margin:0px;
+}
+.box {
+  height:100%;
+}
+#info {
+  font-size:1.5vw;
+}
+.how {
+  z-index:50;
+  cursor:pointer;
+  font-size:2vw;
+  position:fixed;
+  margin:3vw;
+  transform:translateX(93vw);
+}
+#try {
+  margin-top:-3vw;
+  font-size:1.5vw;
+  padding:1vw;
+}
+#back {
+  font-size:1.5vw;
+  margin-top:-4vw;
+  color:white;
+  text-shadow:black 0.1vw 0.1vw 2px;
+}
+#close {
+  cursor:pointer;
+}
+@media only screen and (max-width:770px) and (max-height:1024px) and (-webkit-min-device-pixel-ratio:1.5) and (orientation:portrait) {
+  #info {
+    margin-top:10vw;
+    font-size:3vw;
+  }
+  .box {
+    transform:scale(1.25) translateY(7vw);
+  }
+  #try {
+    transform:translateY(-20vw);
+    font-size:2.5vw;
+    padding:1vw;
+    border-radius:10px;
+  }
+  #back {
+    transform:translateY(-40vw);
+    font-size:2.5vw;
+    padding:1vw;
+    border-radius:10px;
+  }
+}
+@media only screen and (device-width:414px) and (device-height:736px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait) {
+  body {
+    overflow:hidden;
+  }
+  #info {
+    transform:translateY(35vw);
+    font-size:4vw;
+  }
+  .box {
+    transform:scale(1.25) translateY(30vw);
+  }
+  #try {
+    transform:translateY(-35vw);
+    font-size:2.8vw;
+    padding:1vw;
+    border-radius:10px;
+  }
+  #back {
+    transform:translateY(-70vw);
+    font-size:2.5vw;
+    padding:1vw;
+    border-radius:10px;
+  }
+}
+@media only screen and (device-width:375px) and (device-height:812px) and (orientation:portrait) and (-webkit-device-pixel-ratio:3) {
+  body {
+    overflow:hidden;
+  }
+  #info {
+    transform:translateY(35vw);
+    font-size:4vw;
+  }
+  .box {
+    transform:scale(1.25) translateY(30vw);
+  }
+  #try {
+    transform:translateY(-45vw);
+    font-size:2.8vw;
+    padding:1vw;
+    border-radius:10px;
+  }
+  #back {
+    transform:translateY(-90vw);
+    font-size:2.5vw;
+    padding:1vw;
+    border-radius:10px;
+  }
+}
+@keyframes opa {
+  0% {
+    opacity:100%;
+  }
+  1% {
+    opacity:50%;
+  }
+  100% {
+    opacity:100%;
+  }
+}
+@keyframes right {
+  0% {
+    transform:translateX(0px);
+  }
+  100% {
+    transform:translateX(10px);
+  }
+}
+@keyframes left {
+  0% {
+    transform:translateX(0px);
+  }
+  100% {
+    transform:translateX(-10px);
+  }
+}
+@keyframes explotion {
+  0% {
+    transform:scale(15);
+  }
+  100% {
+    transform:scale(0);
+  }
+}
+@keyframes movethis1 {
+  0% {
+    top:-5vw;
+    right:27vw;
+    transform:rotate(360deg) scale(0.3);
+  }
+  100% {
+    top:10vw;
+    right:27vw;
+    transform:rotate(60deg) scale(1.1);
+  }
+}
+@keyframes movethis2 {
+  0% {
+    top:-5vw;
+    right:27vw;
+    transform:rotate(360deg) scale(0.3);
+  }
+  100% {
+    top:3vw;
+    right:27vw;
+    transform:rotate(0deg) scale(1.1);
+  }
+}
+@keyframes movethis3 {
+  0% {
+    top:-2vw;
+    right:9vw;
+    transform:rotate(360deg) scale(0.3);
+  }
+  100% {
+    top:8vw;
+    right:9vw;
+    transform:rotate(0deg) scale(1.1);
+  }
+}
+@keyframes movethis4 {
+  0% {
+    top:-3vw;
+    right:48vw;
+    transform:rotate(360deg) scale(0.3);
+  }
+  100% {
+    top:28vw;
+    right:48vw;
+    transform:rotate(40deg) scale(1.1);
+  }
+}
+@keyframes movethis5 {
+  0% {
+    top:-3vw;
+    right:14vw;
+    transform:rotate(360deg) scale(0.3);
+  }
+  100% {
+    top:26vw;
+    right:14vw;
+    transform:rotate(45deg) scale(1.1);
+  }
+}
+@keyframes movethis6 {
+  0% {
+    top:-3vw;
+    right:24vw;
+    transform:rotate(360deg) scale(0.3);
+  }
+  100% {
+    top:22vw;
+    right:24vw;
+    transform:rotate(-45deg) scale(1.1);
+  }
+}
+
+/* Touch support (see game.js) */
+#playbox {
+  touch-action: none;
+}
+.touch-tool {
+  display: none;
+  position: fixed;
+  z-index: 100;
+  max-width: 25vw;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+}
