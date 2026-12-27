@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html lang="th">
 
 <head>
@@ -31,10 +32,10 @@
 
             <div class="col-2">
                 <i class="fa fa-caret-left float-right" aria-hidden="true" id="left"
-                    style="color: white; font-size: 4vw;" onclick="location.href='game2.html'"></i>
+                    style="color: white; font-size: calc(var(--u) * 4);" onclick="location.href='game2.html'"></i>
 
             </div>
-            <div id="playbox" class="col-7 PlayBox">
+            <div id="playbox" class="col-7 playbox">
                 <div class="row">
                     <div class="col-6">
                         <div id="container-img-l1" class="container-img-l1" onclick="stab1()">
@@ -91,7 +92,7 @@
 
             </div>
             <div class="col-2"> <i class="fa fa-caret-right" aria-hidden="true" id="right"
-                    style="color: white; font-size: 4vw;" onclick="location.href='game4.html'"></i>
+                    style="color: white; font-size: calc(var(--u) * 4);" onclick="location.href='game4.html'"></i>
 
             </div>
             <div class="col-12 d-flex justify-content-center p-0 m-0">
@@ -105,312 +106,312 @@
 </html>
 <style>
 .playbox {
-        height: 35vw;
-        width: 60vw;
+        height: calc(var(--u) * 35);
+        width: calc(var(--u) * 60);
         border-radius: 30px;
-        border: 0.3vw solid white;
+        border: calc(var(--u) * 0.3) solid white;
     }
 #img-l1-1 {
-        right: 18vw;
-        top: -3vw;
-        width: 16vw;
+        right: calc(var(--u) * 18);
+        top: calc(var(--u) * -3);
+        width: calc(var(--u) * 16);
         position: absolute;
         transform: rotate(-45deg);
     }
 #img-l1-2 {
-        right: 18vw;
-        top: 3vw;
-        width: 10vw;
+        right: calc(var(--u) * 18);
+        top: calc(var(--u) * 3);
+        width: calc(var(--u) * 10);
         position: absolute;
     }
 #img-l1-3 {
-        right: 24vw;
-        top: 2vw;
-        width: 10vw;
+        right: calc(var(--u) * 24);
+        top: calc(var(--u) * 2);
+        width: calc(var(--u) * 10);
         position: absolute;
     }
 #img-l1-4 {
-        right: 22vw;
-        top: 5vw;
-        width: 10vw;
+        right: calc(var(--u) * 22);
+        top: calc(var(--u) * 5);
+        width: calc(var(--u) * 10);
         position: absolute;
     }
 #img-l1-5 {
-        right: 21vw;
-        top: 0vw;
-        width: 10vw;
+        right: calc(var(--u) * 21);
+        top: calc(var(--u) * 0);
+        width: calc(var(--u) * 10);
         position: absolute;
     }
 #img-l1-6 {
         z-index: -1;
-        right: 10vw;
-        top: 0vw;
-        width: 26vw;
+        right: calc(var(--u) * 10);
+        top: calc(var(--u) * 0);
+        width: calc(var(--u) * 26);
         position: absolute;
     }
 #stab1 {
         z-index: 1;
-        right: -16vw;
-        top: -24vw;
-        width: 15vw;
+        right: calc(var(--u) * -16);
+        top: calc(var(--u) * -24);
+        width: calc(var(--u) * 15);
         position: absolute;
         opacity: 0%;
         transform: rotate(-120deg);
     }
 #container-img-al1 {
         opacity: 0%;
-        transform: translateY(5vw) translateX(7vw);
+        transform: translateY(calc(var(--u) * 5)) translateX(calc(var(--u) * 7));
     }
 #img-l1-a1 {
-        right: 19vw;
-        top: -5vw;
-        width: 3vw;
+        right: calc(var(--u) * 19);
+        top: calc(var(--u) * -5);
+        width: calc(var(--u) * 3);
         transform: rotate(-90deg);
         position: absolute;
     }
 #img-l1-a2 {
-        right: 13vw;
-        top: -1vw;
-        width: 3vw;
+        right: calc(var(--u) * 13);
+        top: calc(var(--u) * -1);
+        width: calc(var(--u) * 3);
         transform: rotate(-20deg);
         position: absolute;
     }
 #img-l1-a3 {
-        right: 30vw;
-        top: -3vw;
-        width: 3vw;
+        right: calc(var(--u) * 30);
+        top: calc(var(--u) * -3);
+        width: calc(var(--u) * 3);
         transform: rotate(70deg);
         position: absolute;
     }
 #img-l1-a4 {
-        right: 26vw;
-        top: 12vw;
-        width: 3vw;
+        right: calc(var(--u) * 26);
+        top: calc(var(--u) * 12);
+        width: calc(var(--u) * 3);
         transform: rotate(120deg);
         position: absolute;
     }
 #img-l1-a5 {
-        right: 30vw;
-        top: 7vw;
-        width: 4vw;
+        right: calc(var(--u) * 30);
+        top: calc(var(--u) * 7);
+        width: calc(var(--u) * 4);
         transform: rotate(120deg);
         position: absolute;
     }
 #img-l1-a6 {
-        right: 15vw;
-        top: 10vw;
-        width: 5vw;
+        right: calc(var(--u) * 15);
+        top: calc(var(--u) * 10);
+        width: calc(var(--u) * 5);
         transform: rotate(0deg);
         position: absolute;
     }
 #img-l1-a7 {
-        right: 12vw;
-        top: 6vw;
-        width: 4vw;
+        right: calc(var(--u) * 12);
+        top: calc(var(--u) * 6);
+        width: calc(var(--u) * 4);
         transform: rotate(80deg);
         position: absolute;
     }
 .container-img-l1 {
-        transform: translateX(13vw) scale(1.2);
+        transform: translateX(calc(var(--u) * 13)) scale(1.2);
         cursor: pointer;
-        transform: translateX(8vw);
+        transform: translateX(calc(var(--u) * 8));
     }
 #img-l2-1 {
-        right: 10vw;
-        top: 14vw;
-        width: 14vw;
+        right: calc(var(--u) * 10);
+        top: calc(var(--u) * 14);
+        width: calc(var(--u) * 14);
         position: absolute;
         transform: rotate(150deg);
     }
 #img-l2-2 {
-        right: 10vw;
-        top: 15vw;
-        width: 10vw;
+        right: calc(var(--u) * 10);
+        top: calc(var(--u) * 15);
+        width: calc(var(--u) * 10);
         position: absolute;
         transform: rotate(45deg);
     }
 #img-l2-3 {
-        right: 8vw;
-        top: 19vw;
-        width: 8vw;
+        right: calc(var(--u) * 8);
+        top: calc(var(--u) * 19);
+        width: calc(var(--u) * 8);
         position: absolute;
         transform: rotate(-45deg);
     }
 #img-l2-4 {
-        right: 12vw;
-        top: 19vw;
-        width: 8vw;
+        right: calc(var(--u) * 12);
+        top: calc(var(--u) * 19);
+        width: calc(var(--u) * 8);
         position: absolute;
         transform: rotate(-45deg);
     }
 #img-l2-5 {
-        right: 8vw;
-        top: 20vw;
-        width: 10vw;
+        right: calc(var(--u) * 8);
+        top: calc(var(--u) * 20);
+        width: calc(var(--u) * 10);
         position: absolute;
         transform: rotate(45deg);
     }
 #img-l2-6 {
-        right: 7vw;
-        top: 23vw;
-        width: 8vw;
+        right: calc(var(--u) * 7);
+        top: calc(var(--u) * 23);
+        width: calc(var(--u) * 8);
         position: absolute;
         transform: rotate(-30deg);
     }
 #img-l2-7 {
-        right: 11vw;
-        top: 24vw;
-        width: 8vw;
+        right: calc(var(--u) * 11);
+        top: calc(var(--u) * 24);
+        width: calc(var(--u) * 8);
         position: absolute;
         transform: rotate(-30deg);
     }
 #img-l2-9 {
-        right: 11vw;
-        top: 15vw;
-        width: 6vw;
+        right: calc(var(--u) * 11);
+        top: calc(var(--u) * 15);
+        width: calc(var(--u) * 6);
         position: absolute;
         transform: rotate(30deg);
 
     }
 #img-l2-10 {
-        right: 12vw;
-        top: 14vw;
-        width: 8vw;
+        right: calc(var(--u) * 12);
+        top: calc(var(--u) * 14);
+        width: calc(var(--u) * 8);
         position: absolute;
         transform: rotate(15deg);
 
     }
 #img-l2-11 {
-        right: 14vw;
-        top: 17vw;
-        width: 6vw;
+        right: calc(var(--u) * 14);
+        top: calc(var(--u) * 17);
+        width: calc(var(--u) * 6);
         position: absolute;
         transform: rotate(60deg);
 
     }
 #img-l2-12 {
-        right: 9vw;
-        top: 20vw;
-        width: 6vw;
+        right: calc(var(--u) * 9);
+        top: calc(var(--u) * 20);
+        width: calc(var(--u) * 6);
         position: absolute;
         transform: rotate(30deg);
 
     }
 #img-l2-13 {
-        right: 10vw;
-        top: 19vw;
-        width: 8vw;
+        right: calc(var(--u) * 10);
+        top: calc(var(--u) * 19);
+        width: calc(var(--u) * 8);
         position: absolute;
         transform: rotate(15deg);
 
     }
 #img-l2-14 {
-        right: 12vw;
-        top: 21vw;
-        width: 6vw;
+        right: calc(var(--u) * 12);
+        top: calc(var(--u) * 21);
+        width: calc(var(--u) * 6);
         position: absolute;
         transform: rotate(60deg);
 
     }
 #img-l2-15 {
-        right: 12vw;
-        top: 21vw;
-        width: 11vw;
+        right: calc(var(--u) * 12);
+        top: calc(var(--u) * 21);
+        width: calc(var(--u) * 11);
         position: absolute;
         transform: rotate(75deg);
     }
 #stab2 {
         z-index: 1;
-        right: -30vw;
-        top: -20vw;
-        width: 15vw;
+        right: calc(var(--u) * -30);
+        top: calc(var(--u) * -20);
+        width: calc(var(--u) * 15);
         position: absolute;
         opacity: 0%;
         transform: rotate(-130deg);
     }
 #img-r1-1 {
-        right: 13vw;
-        top: 3vw;
-        width: 6vw;
+        right: calc(var(--u) * 13);
+        top: calc(var(--u) * 3);
+        width: calc(var(--u) * 6);
         position: absolute;
         transform: rotate(30deg);
     }
 #img-r1-2 {
-        right: 13vw;
-        top: 8vw;
-        width: 8vw;
+        right: calc(var(--u) * 13);
+        top: calc(var(--u) * 8);
+        width: calc(var(--u) * 8);
         position: absolute;
         transform: rotate(-75deg);
     }
 #img-r1-3 {
-        right: 5vw;
-        top: 2vw;
-        width: 9vw;
+        right: calc(var(--u) * 5);
+        top: calc(var(--u) * 2);
+        width: calc(var(--u) * 9);
         position: absolute;
         transform: rotate(-90deg);
     }
 #img-r1-4 {
-        right: 0vw;
-        top: 15vw;
-        width: 18vw;
+        right: calc(var(--u) * 0);
+        top: calc(var(--u) * 15);
+        width: calc(var(--u) * 18);
         position: absolute;
     }
 #img-r1-5 {
-        right: 0vw;
-        top: 10vw;
-        width: 17vw;
+        right: calc(var(--u) * 0);
+        top: calc(var(--u) * 10);
+        width: calc(var(--u) * 17);
         position: absolute;
         transform: rotate(60deg);
     }
 #img-r1-6 {
-        right: 4vw;
-        top: 25vw;
-        width: 9vw;
+        right: calc(var(--u) * 4);
+        top: calc(var(--u) * 25);
+        width: calc(var(--u) * 9);
         position: absolute;
         transform: rotate(120deg);
     }
 #img-r1-7 {
-        right: 13vw;
-        top: 23vw;
-        width: 6vw;
+        right: calc(var(--u) * 13);
+        top: calc(var(--u) * 23);
+        width: calc(var(--u) * 6);
         position: absolute;
     }
 #img-r1-8 {
-        right: 4vw;
-        top: 17vw;
-        width: 12vw;
+        right: calc(var(--u) * 4);
+        top: calc(var(--u) * 17);
+        width: calc(var(--u) * 12);
         position: absolute;
     }
 #img-r1-9 {
-        right: 2vw;
-        top: 13vw;
-        width: 9vw;
+        right: calc(var(--u) * 2);
+        top: calc(var(--u) * 13);
+        width: calc(var(--u) * 9);
         position: absolute;
         transform: rotate(120deg);
     }
 #stab3 {
         z-index: 1;
-        right: 15vw;
-        top: -30vw;
-        width: 15vw;
+        right: calc(var(--u) * 15);
+        top: calc(var(--u) * -30);
+        width: calc(var(--u) * 15);
         position: absolute;
         opacity: 0%;
         transform: rotate(160deg);
     }
 #play {
         display: none;
-        padding: 1vw;
-        font-size: 1.3vw;
+        padding: calc(var(--u) * 1);
+        font-size: calc(var(--u) * 1.3);
         position: fixed;
-        margin: 3vw;
-        width: 15vw;
-        transform: translateX(79vw) translateY(3vw);
-        border: 0.2vw solid black;
+        margin: calc(var(--u) * 3);
+        width: calc(var(--u) * 15);
+        transform: translateX(calc(var(--u) * 79)) translateY(calc(var(--u) * 3));
+        border: calc(var(--u) * 0.2) solid black;
         border-radius: 10px;
     }
 #info {
-        transform: translateY(1.2vw);
-        font-size: 2vw;
+        transform: translateY(calc(var(--u) * 1.2));
+        font-size: calc(var(--u) * 2);
     }
 #left:hover {
         animation: left .5s infinite linear alternate;
@@ -420,153 +421,12 @@
         animation: right .5s infinite linear alternate;
 
     }
-@media only screen and (max-width: 770px) and (max-height: 1024px) and (-webkit-min-device-pixel-ratio: 1.5) and (orientation: portrait) {
-        #info {
-            margin-top: 10vw;
-            font-size: 3vw;
-        }
-
-        .box {
-            transform: scale(1.25) translateY(7vw);
-        }
-
-        #try {
-            transform: translateY(-20vw);
-            font-size: 2.5vw;
-            padding: 1vw;
-            border-radius: 10px;
-
-        }
-
-        #back {
-            transform: translateY(-40vw);
-            font-size: 2.5vw;
-            padding: 1vw;
-            border-radius: 10px;
-        }
-    }
-@media only screen and (device-width : 414px) and (device-height : 736px) and (-webkit-device-pixel-ratio : 3) and (orientation: portrait) {
-        body {
-            overflow: hidden;
-        }
-
-        #info {
-            transform: translateY(35vw);
-            font-size: 4vw;
-        }
-
-        .box {
-            transform: scale(1.25) translateY(30vw);
-        }
-
-        #try {
-            transform: translateY(-35vw);
-            font-size: 2.8vw;
-            padding: 1vw;
-            border-radius: 10px;
-
-        }
-
-        #back {
-            transform: translateY(-70vw);
-            font-size: 2.5vw;
-            padding: 1vw;
-            border-radius: 10px;
-        }
-    }
-@media only screen and (max-width: 450px) and (orientation: portrait) {
-        body {
-            overflow: hidden;
-        }
-
-        #info {
-            transform: translateY(35vw);
-            font-size: 4vw;
-        }
-
-        .box {
-            transform: scale(1.25) translateY(30vw);
-        }
-
-        #try {
-            transform: translateY(-35vw);
-            font-size: 2.8vw;
-            padding: 1vw;
-            border-radius: 10px;
-
-        }
-
-        #back {
-            transform: translateY(-70vw);
-            font-size: 2.5vw;
-            padding: 1vw;
-            border-radius: 10px;
-        }
-    }
-@media only screen and (device-width : 375px) and (device-height : 812px) and (orientation: portrait) and (-webkit-device-pixel-ratio : 3) {
-        body {
-            overflow: hidden;
-        }
-
-        #info {
-            transform: translateY(35vw);
-            font-size: 4vw;
-        }
-
-        .box {
-            transform: scale(1.25) translateY(30vw);
-        }
-
-        #try {
-            transform: translateY(-45vw);
-            font-size: 2.8vw;
-            padding: 1vw;
-            border-radius: 10px;
-
-        }
-
-        #back {
-            transform: translateY(-90vw);
-            font-size: 2.5vw;
-            padding: 1vw;
-            border-radius: 10px;
-        }
-    }
-@media only screen and (min-width: 1024px) and (max-height: 1366px) and (orientation: portrait) and (-webkit-min-device-pixel-ratio: 1.5) {
-        body {
-            overflow: hidden;
-        }
-
-        #info {
-            transform: translateY(30vw);
-            font-size: 4vw;
-        }
-
-        .box {
-            transform: scale(1.3) translateY(30vw);
-        }
-
-        #try {
-            transform: translateY(-20vw);
-            font-size: 2.8vw;
-            padding: 1vw;
-            border-radius: 10px;
-
-        }
-
-        #back {
-            transform: translateY(-45vw);
-            font-size: 2.5vw;
-            padding: 1vw;
-            border-radius: 10px;
-        }
-    }
 .container-img-r1 {
-        transform: translateX(2vw);
+        transform: translateX(calc(var(--u) * 2));
         cursor: pointer;
     }
 .container-img-l2 {
-        transform: translateX(3vw);
+        transform: translateX(calc(var(--u) * 3));
         cursor: pointer;
     }
 </style>
@@ -587,8 +447,8 @@
 
         stab.style.transition = "1s";
         stab.style.opacity = "100%";
-        stab.style.right = "4vw";
-        stab.style.top = "-12vw";
+        stab.style.right = "calc(var(--u) * 4)";
+        stab.style.top = "calc(var(--u) * -12)";
 
         cor1.style.opacity = "0%";
         cor1.style.transition = "2s 1s";
@@ -611,8 +471,8 @@
 
         stab.style.transition = "2s";
         stab.style.opacity = "100%";
-        stab.style.right = "-4vw";
-        stab.style.top = "-6vw";
+        stab.style.right = "calc(var(--u) * -4)";
+        stab.style.top = "calc(var(--u) * -6)";
 
         var cor1 = document.getElementById("img-l2-2");
         var cor2 = document.getElementById("img-l2-3");
@@ -666,8 +526,8 @@
 
         stab.style.transition = "2s";
         stab.style.opacity = "100%";
-        stab.style.right = "6vw";
-        stab.style.top = "-5vw";
+        stab.style.right = "calc(var(--u) * 6)";
+        stab.style.top = "calc(var(--u) * -5)";
 
         var ball = document.getElementById("img-r1-1");
         ball.style.filter = "saturate(0)";

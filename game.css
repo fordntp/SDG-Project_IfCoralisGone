@@ -1,7 +1,11 @@
-/* Shared styles for game1-8. Page-specific layout stays in each game's <style>. */
 @import url('https://fonts.googleapis.com/css2?family=Prompt:wght@300&display=swap');
+/* Shared styles for game1-8. Page-specific layout stays in each game's <style>.
+   Sizes use --u (1vw on landscape screens; larger on portrait phones, see bottom). */
+:root {
+  --u: 1vw;
+}
 html {
-  font-size:1vw;
+  font-size:calc(var(--u) * 1);
   overflow-x:hidden;
 }
 i {
@@ -29,99 +33,33 @@ body {
   height:100%;
 }
 #info {
-  font-size:1.5vw;
+  font-size:calc(var(--u) * 1.5);
 }
 .how {
   z-index:50;
   cursor:pointer;
-  font-size:2vw;
+  font-size:calc(var(--u) * 2);
   position:fixed;
-  margin:3vw;
-  transform:translateX(93vw);
+  margin:calc(var(--u) * 3);
+  transform:translateX(calc(var(--u) * 93));
 }
 #try {
-  margin-top:-3vw;
-  font-size:1.5vw;
-  padding:1vw;
+  margin-top:calc(var(--u) * -3);
+  font-size:calc(var(--u) * 1.5);
+  padding:calc(var(--u) * 1);
 }
 #back {
-  font-size:1.5vw;
-  margin-top:-4vw;
+  font-size:calc(var(--u) * 1.5);
+  margin-top:calc(var(--u) * -4);
   color:white;
-  text-shadow:black 0.1vw 0.1vw 2px;
+  text-shadow:black calc(var(--u) * 0.1) calc(var(--u) * 0.1) 2px;
 }
 #close {
   cursor:pointer;
 }
-@media only screen and (max-width:770px) and (max-height:1024px) and (-webkit-min-device-pixel-ratio:1.5) and (orientation:portrait) {
-  #info {
-    margin-top:10vw;
-    font-size:3vw;
-  }
-  .box {
-    transform:scale(1.25) translateY(7vw);
-  }
-  #try {
-    transform:translateY(-20vw);
-    font-size:2.5vw;
-    padding:1vw;
-    border-radius:10px;
-  }
-  #back {
-    transform:translateY(-40vw);
-    font-size:2.5vw;
-    padding:1vw;
-    border-radius:10px;
-  }
-}
-@media only screen and (device-width:414px) and (device-height:736px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait) {
-  body {
-    overflow:hidden;
-  }
-  #info {
-    transform:translateY(35vw);
-    font-size:4vw;
-  }
-  .box {
-    transform:scale(1.25) translateY(30vw);
-  }
-  #try {
-    transform:translateY(-35vw);
-    font-size:2.8vw;
-    padding:1vw;
-    border-radius:10px;
-  }
-  #back {
-    transform:translateY(-70vw);
-    font-size:2.5vw;
-    padding:1vw;
-    border-radius:10px;
-  }
-}
-@media only screen and (device-width:375px) and (device-height:812px) and (orientation:portrait) and (-webkit-device-pixel-ratio:3) {
-  body {
-    overflow:hidden;
-  }
-  #info {
-    transform:translateY(35vw);
-    font-size:4vw;
-  }
-  .box {
-    transform:scale(1.25) translateY(30vw);
-  }
-  #try {
-    transform:translateY(-45vw);
-    font-size:2.8vw;
-    padding:1vw;
-    border-radius:10px;
-  }
-  #back {
-    transform:translateY(-90vw);
-    font-size:2.5vw;
-    padding:1vw;
-    border-radius:10px;
-  }
-}
+
+
+
 @keyframes opa {
   0% {
     opacity:100%;
@@ -159,75 +97,86 @@ body {
 }
 @keyframes movethis1 {
   0% {
-    top:-5vw;
-    right:27vw;
+    top:calc(var(--u) * -5);
+    right:calc(var(--u) * 27);
     transform:rotate(360deg) scale(0.3);
   }
   100% {
-    top:10vw;
-    right:27vw;
+    top:calc(var(--u) * 10);
+    right:calc(var(--u) * 27);
     transform:rotate(60deg) scale(1.1);
   }
 }
 @keyframes movethis2 {
   0% {
-    top:-5vw;
-    right:27vw;
+    top:calc(var(--u) * -5);
+    right:calc(var(--u) * 27);
     transform:rotate(360deg) scale(0.3);
   }
   100% {
-    top:3vw;
-    right:27vw;
+    top:calc(var(--u) * 3);
+    right:calc(var(--u) * 27);
     transform:rotate(0deg) scale(1.1);
   }
 }
 @keyframes movethis3 {
   0% {
-    top:-2vw;
-    right:9vw;
+    top:calc(var(--u) * -2);
+    right:calc(var(--u) * 9);
     transform:rotate(360deg) scale(0.3);
   }
   100% {
-    top:8vw;
-    right:9vw;
+    top:calc(var(--u) * 8);
+    right:calc(var(--u) * 9);
     transform:rotate(0deg) scale(1.1);
   }
 }
 @keyframes movethis4 {
   0% {
-    top:-3vw;
-    right:48vw;
+    top:calc(var(--u) * -3);
+    right:calc(var(--u) * 48);
     transform:rotate(360deg) scale(0.3);
   }
   100% {
-    top:28vw;
-    right:48vw;
+    top:calc(var(--u) * 28);
+    right:calc(var(--u) * 48);
     transform:rotate(40deg) scale(1.1);
   }
 }
 @keyframes movethis5 {
   0% {
-    top:-3vw;
-    right:14vw;
+    top:calc(var(--u) * -3);
+    right:calc(var(--u) * 14);
     transform:rotate(360deg) scale(0.3);
   }
   100% {
-    top:26vw;
-    right:14vw;
+    top:calc(var(--u) * 26);
+    right:calc(var(--u) * 14);
     transform:rotate(45deg) scale(1.1);
   }
 }
 @keyframes movethis6 {
   0% {
-    top:-3vw;
-    right:24vw;
+    top:calc(var(--u) * -3);
+    right:calc(var(--u) * 24);
     transform:rotate(360deg) scale(0.3);
   }
   100% {
-    top:22vw;
-    right:24vw;
+    top:calc(var(--u) * 22);
+    right:calc(var(--u) * 24);
     transform:rotate(-45deg) scale(1.1);
   }
+}
+
+/* Standards mode (DOCTYPE): keep the full-height layout quirks mode used to give */
+html {
+  height: 100%;
+}
+.how {
+  line-height: 1;
+}
+.box {
+  height: 100vh;
 }
 
 /* Touch support (see game.js) */
@@ -238,7 +187,85 @@ body {
   display: none;
   position: fixed;
   z-index: 100;
-  max-width: 25vw;
+  max-width: calc(var(--u) * 25);
   pointer-events: none;
   transform: translate(-50%, -50%);
+}
+
+/* Portrait phones & tablets: one layout for every device.
+   Everything is sized in --u, so raising it scales the whole game up to fill the width.
+   "html body" raises specificity above each game's own <style>, which loads later. */
+@media (orientation: portrait) {
+  :root {
+    --u: 1.45vw;
+  }
+  html body {
+    overflow-y: auto;
+  }
+  html body > div:has(> #box) {
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 18vw 0 8vw;
+  }
+  html body #info {
+    transform: none;
+    margin: 0 0 6vw;
+    padding: 0 6vw;
+    font-size: 4.6vw;
+    line-height: 1.5;
+    text-align: center;
+  }
+  html body .box {
+    height: auto;
+    transform: none;
+  }
+  /* On desktop col-7 caps the play area at 58.33% of the width; keep that ratio in u */
+  html body .playbox {
+    flex: 0 0 auto;
+    max-width: none;
+    width: calc(var(--u) * 58.333);
+  }
+  html body .box > .col-2 {
+    flex: 0 0 7.5vw;
+    max-width: 7.5vw;
+    padding: 0;
+    text-align: center;
+  }
+  /* next/previous arrows: bigger tap target (size is set inline, hence !important) */
+  html body .box > .col-2 i {
+    font-size: 11vw !important;
+    padding: 3vw 0;
+  }
+  html body #try {
+    transform: none;
+    margin-top: 8vw;
+    padding: 2.5vw 6vw;
+    font-size: 4.4vw;
+    border-radius: 3vw;
+  }
+  html body #back {
+    transform: none;
+    margin-top: 5vw;
+    padding: 2vw 4vw;
+    font-size: 4vw;
+  }
+  html body .how {
+    transform: none;
+    right: 0;
+    margin: 4vw;
+    font-size: 8vw;
+  }
+  html body #play {
+    transform: none;
+    right: 0;
+    top: 14vw;
+    width: 72vw;
+    margin: 0 4vw;
+    padding: 4vw;
+    font-size: 4vw;
+    background: #fff;
+  }
 }
