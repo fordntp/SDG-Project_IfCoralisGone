@@ -4462,6 +4462,12 @@ and (-webkit-min-device-pixel-ratio: 1.5) {
   .arrow.arr7 {
     translate: -13.5vw 0;
   }
+  /* "did you know" facts on the loading screen */
+  #grtext p {
+    font-size: 3.8vw;
+    padding: 4vw 6vw;
+    text-align: center;
+  }
   /* coral info popup: full-width card, picture above text */
   .infoPopup {
     left: 4vw;
