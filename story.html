@@ -1,0 +1,907 @@
+<html lang="th">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="description" content="ถ้าปะการังหายไป... เว็บไซต์เรียนรู้ความสำคัญของแนวปะการัง สาเหตุที่ปะการังถูกทำลาย และวิธีช่วยกันอนุรักษ์ ผ่านมินิเกมแบบโต้ตอบ">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ifcoralisgone.netlify.app/">
+  <meta property="og:title" content="ถ้าปะการังหายไป...">
+  <meta property="og:description" content="เรียนรู้ความสำคัญของแนวปะการังและวิธีอนุรักษ์ ผ่านมินิเกมแบบโต้ตอบ">
+  <meta property="og:image" content="https://ifcoralisgone.netlify.app/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.3/css/all.css"
+    integrity="sha384-UHRtZLI+pbxtHCWp1t77Bi1L4ZtiqrqD80Kn4Z8NTSRyMA2Fd33n5dQ8lWUE00s/" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css"
+    integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <!--PRELOAD-->
+  <link rel="stylesheet" href="styles.css">
+  <title>ถ้าปะการังหายไป...</title>
+</head>
+
+<body>
+  <div  class="text-center" id="overlayer">
+    <div class="loader text-center">
+      <div id="logo-svg">
+        <svg class="text-center" width="400" height="400" viewPort="0 0 400 400" version="1.1"
+          xmlns="http://www.w3.org/2000/svg">
+
+          <path id="bowl" fill-rule="evenodd" fill="rgb( 0, 108, 125 )"
+            d="M194.115,136.050 C234.545,136.050 267.321,168.722 267.321,209.025 C267.321,249.328 234.545,282.000 194.115,282.000 C153.684,282.000 120.909,249.328 120.909,209.025 C120.909,168.722 153.684,136.050 194.115,136.050 Z" />
+
+          <path id="liquid" fill-rule="evenodd" clip-path="url(#clipPath)" fill="rgb( 227, 246, 255 )"
+            d="M194.115,136.050 C234.545,136.050 267.321,168.722 267.321,209.025 C267.321,249.328 234.545,282.000 194.115,282.000 C153.684,282.000 120.909,249.328 120.909,209.025 C120.909,168.722 153.684,136.050 194.115,136.050 Z" />
+
+          <clipPath id="clipPath">
+            <path id="clippingPath"
+              d="M802.000,464.000 C802.000,464.000 401.000,464.000 401.000,464.000 C401.000,464.000 400.000,464.000 400.000,464.000 C400.000,464.000 -1.000,464.000 -1.000,464.000 C-1.000,464.000 -2.498,292.434 -1.000,240.000 C103.869,240.000 120.123,189.000 200.000,189.000 C274.426,189.000 300.545,239.829 400.511,239.996 C504.916,239.829 521.255,189.000 601.000,189.000 C675.549,189.000 701.625,240.000 802.000,240.000 C799.004,240.000 802.000,464.000 802.000,464.000 Z" />
+          </clipPath>
+        </svg>
+        <img id="logo" class="text-center" src="ถ้าปะการังหายไป-01.webp">
+      </div>
+        <p style="font-size: 1vw;">PLEASE WAIT FOR LOADING</p>
+      <div id="grtext" class="center-text">
+        <p id="q1">รู้หรือไม่? ปะการังไม่ใช่พืชนะ</p>
+        <p id="q2">แนวปะการังครอบคลุมพื้นท้องทะเลไม่ถึง 1% แต่เป็นที่อยู่ของสัตว์ทะเลอย่างน้อย 25%!</p>
+        <p id="q3">ทะเลก็มีชีวิต ทะเลก็มีหัวใจ!</p>
+        <p id="q4">ปะการังเป็นระบบนิเวศที่อ่อนไหวมากและกำลังจะตายจากภาวะโลกร้อน!</p>
+        <p id="q5">Great Barrier Reef เป็นแนวปะการังที่ใหญ่ที่สุดในโลกยาวถึง 2,300 กิโลเมตร </p>
+        <p id="q6">ประเทศไทยมีแนวปะการังประมาณ 149,000 ไร่ ทั้งฝั่งอันดามันและอ่าวไทย (สำรวจปี 2564)</p>
+        <p id="q7">สีสันของปะการังส่วนใหญ่มาจากสาหร่ายซูแซนเทลลีที่อาศัยอยู่ในเนื้อเยื่อ</p>
+        <p id="q8">ปะการัง ปะการัง ช่วยกันรักษา!</p>
+        <p id="q9">สัตว์คล้ายปะการังปรากฏขึ้นครั้งแรกในยุคแคมเบรียน กว่า 500 ล้านปีมาแล้ว</p>
+        <p id="q10">แนวปะการังที่เสียหายจากการฟอกขาว อาจใช้เวลาราว 10–15 ปีจึงจะฟื้นตัว หากไม่ถูกทำลายซ้ำ</p>
+        <p id="q11">ปะการังพิลลาร์ในทะเลแคริบเบียน เติบโตเป็นแท่งได้สูงถึงราว 3 เมตร</p>
+        <p id="q12">Great Barrier Reef ที่ประเทศออสเตรเลีย ประกอบด้วยแนวปะการังราว 2,900 แนว</p>
+        <p id="q13">แนวปะการังช่วยลดความรุนแรงของคลื่นที่ซัดเข้าฝั่ง ปกป้องชายฝั่งจากการกัดเซาะ</p>
+        <p id="q14">ปะการังกินอาหารโดยใช้หนวดจับแพลงก์ตอนที่ล่องลอยอยู่ในน้ำส่งเข้าปากซึ่งอยู่ตรงกลาง</p>
+        <p id="q15">ปะการังฟอกขาวเป็นปรากฏการณ์ที่เนื้อเยื่อปะการังมีสีซีดลงจากการสูญเสียสาหร่ายซูแซนเทลลี</p>
+        <p id="q16">ระหว่างปี 2552–2561 โลกสูญเสียปะการังไปราว 14% สาเหตุหลักคืออุณหภูมิน้ำทะเลที่สูงขึ้น</p>
+        <p id="q17">ปะการังฟอกขาวครั้งใหญ่ปี 2553 ทำให้ปะการังที่หมู่เกาะสุรินทร์ตายเป็นวงกว้าง และใช้เวลาราว 13 ปีกว่าจะฟื้นตัว</p>
+        <p id="q18">ผู้คนราว 500 ล้านคนทั่วโลกพึ่งพาแนวปะการังเป็นแหล่งอาหาร ปกป้องชายฝั่ง และเลี้ยงชีพ</p>
+        <p id="q19">แนวปะการังเป็นหนึ่งในระบบนิเวศที่เก่าแก่ที่สุดในโลก</p>
+        <p id="q20">ปะการังหลายชนิดปล่อยเซลล์สืบพันธุ์พร้อมกันในช่วง 2–4 ชั่วโมงหลังพระอาทิตย์ตก ไม่กี่คืนหลังพระจันทร์เต็มดวง</p>
+        <p id="q21">รู้หรือไม่? ปะการังไม่ใช่พืชนะ</p>
+        <p id="q22">แนวปะการังครอบคลุมพื้นท้องทะเลไม่ถึง 1% แต่เป็นที่อยู่ของสัตว์ทะเลอย่างน้อย 25%!</p>
+        <p id="q23">ทะเลก็มีชีวิต ทะเลก็มีหัวใจ!</p>
+        <p id="q24">ปะการังเป็นระบบนิเวศที่อ่อนไหวมากและกำลังจะตายจากภาวะโลกร้อน!</p>
+        <p id="q25">Great Barrier Reef เป็นแนวปะการังที่ใหญ่ที่สุดในโลกยาวถึง 2,300 กิโลเมตร </p>
+        <p id="q26">ประเทศไทยมีแนวปะการังประมาณ 149,000 ไร่ ทั้งฝั่งอันดามันและอ่าวไทย (สำรวจปี 2564)</p>
+        <p id="q27">สีสันของปะการังส่วนใหญ่มาจากสาหร่ายซูแซนเทลลีที่อาศัยอยู่ในเนื้อเยื่อ</p>
+        <p id="q28">ปะการัง ปะการัง ช่วยกันรักษา!</p>
+        <p id="q29">สัตว์คล้ายปะการังปรากฏขึ้นครั้งแรกในยุคแคมเบรียน กว่า 500 ล้านปีมาแล้ว</p>
+        <p id="q30">แนวปะการังที่เสียหายจากการฟอกขาว อาจใช้เวลาราว 10–15 ปีจึงจะฟื้นตัว หากไม่ถูกทำลายซ้ำ</p>
+        <p id="q31">ปะการังพิลลาร์ในทะเลแคริบเบียน เติบโตเป็นแท่งได้สูงถึงราว 3 เมตร</p>
+        <p id="q32">Great Barrier Reef ที่ประเทศออสเตรเลีย ประกอบด้วยแนวปะการังราว 2,900 แนว</p>
+        <p id="q33">แนวปะการังช่วยลดความรุนแรงของคลื่นที่ซัดเข้าฝั่ง ปกป้องชายฝั่งจากการกัดเซาะ</p>
+        <p id="q34">ปะการังกินอาหารโดยใช้หนวดจับแพลงก์ตอนที่ล่องลอยอยู่ในน้ำส่งเข้าปากซึ่งอยู่ตรงกลาง</p>
+        <p id="q35">ปะการังฟอกขาวเป็นปรากฏการณ์ที่เนื้อเยื่อปะการังมีสีซีดลงจากการสูญเสียสาหร่ายซูแซนเทลลี</p>
+        <p id="q36">ระหว่างปี 2552–2561 โลกสูญเสียปะการังไปราว 14% สาเหตุหลักคืออุณหภูมิน้ำทะเลที่สูงขึ้น</p>
+        <p id="q37">ปะการังฟอกขาวครั้งใหญ่ปี 2553 ทำให้ปะการังที่หมู่เกาะสุรินทร์ตายเป็นวงกว้าง และใช้เวลาราว 13 ปีกว่าจะฟื้นตัว</p>
+        <p id="q38">ผู้คนราว 500 ล้านคนทั่วโลกพึ่งพาแนวปะการังเป็นแหล่งอาหาร ปกป้องชายฝั่ง และเลี้ยงชีพ</p>
+        <p id="q39">แนวปะการังเป็นหนึ่งในระบบนิเวศที่เก่าแก่ที่สุดในโลก</p>
+        <p id="q40">ปะการังหลายชนิดปล่อยเซลล์สืบพันธุ์พร้อมกันในช่วง 2–4 ชั่วโมงหลังพระอาทิตย์ตก ไม่กี่คืนหลังพระจันทร์เต็มดวง</p>
+      </div>
+      <img class="text-center" id="in-img" src="ฝูงปลานง.webp" alt="">
+    </div>
+  </div>
+
+  <div id="main" class="row main">
+    <div class="col-4 container-img-l1">
+      <img id="img-l1-6" src="ปะการัง กัลปังหา + ใบไม้ ใหม่/กัลปังหา.webp">
+      <img id="img-l1-0" src="ปะการังนิ่ง/หิน-03.webp" alt="">
+      <img id="img-l1-1" src="ปะการัง กัลปังหา + ใบไม้ ใหม่/กัลปังหา.webp">
+      <img id="img-l1-5" src="ปะการังนิ่ง/ปะการังเขากวาง.webp">
+      <img id="img-l1-2-1" src="ปะการังนิ่ง/ปะการังเคลือบ.webp">
+      <img id="img-l1-2-2" src="ปะการังนิ่ง/ปะการังเคลือบ.webp">
+      <img id="img-l1-2-3" src="ปะการังนิ่ง/ปะการังเคลือบ.webp">
+      <img id="img-l1-4" src="ปักเป้า.webp">
+      <img id="img-l1-3" src="ปะการัง ฟองน้ำ(แก้ดำ)/พุ่มสีเขียว.webp">
+      <div class="fish">
+        <img id="img-free-3" src="ฝูงปลานง.webp">
+        <img id="img-free-4" src="ฝูงปลานง.webp">
+      </div>
+
+    </div>
+    <div class="col-4 info">
+      <div class="center-text">
+        <div class="mtitle">
+          <img id="title" src="Title.webp">
+          <img id="t1" src="ข้อความ/t1.webp">
+          <img id="t2" src="ข้อความ/t2.webp">
+          <img id="t3" src="ข้อความ/t3.webp">
+          <img id="t4" src="ข้อความ/t4.webp">
+          <img id="t5" src="ข้อความ/t5.webp">
+          <img id="t6" src="ข้อความ/t6.webp">
+          <img id="t7" src="ข้อความ/t7.webp">
+          <img id="t8" src="ข้อความ/t8.webp">
+          <img id="t9" src="ข้อความ/t9.webp">
+          <img id="t10" src="ข้อความ/t10.webp">
+          <img id="t11" src="ข้อความ/t11.webp">
+          <img id="t12" src="ข้อความ/t12.webp">
+          <img id="t13" src="ข้อความ/t13.webp">
+          <img id="t14" src="ข้อความ/t14.webp">
+          <img id="t15" src="ข้อความ/t15.webp">
+          <img id="t16" src="ข้อความ/t16.webp">
+          <img id="t17" src="ข้อความ/t17.webp">
+          <img id="t18" src="ข้อความ/t18.webp">
+          <img id="t19" src="ข้อความ/t19.webp">
+          <img id="t20" src="ข้อความ/t20.webp">
+        </div>
+        <b>
+          แนวปะการังอาจดูเป็นเพียงที่พักผ่อนหย่อนใจดึงดูดนักท่องเที่ยวมาเชยชมธรรมชาติที่งดงามแต่แท้จริงแล้วนั้นแนวปะการังมีความสำคัญมากกว่านั้นในขณะปัจจุบันปะการังกำลังถูกคุกคามด้วยฝีมือของมนุษย์เอง
+          ส่งผลกระทบต่อระบบนิเทศท้องทะเลจนถึงภาคพื้นดิน
+        </b>
+        <div id="t21">เมื่อปะการังที่เป็นบ้าน เป็นที่วางไข่ <br>
+          ที่หลบภัยของสัตว์ทะเลลดลง<br>
+          รายได้ชาวประมงก็จะลดลงตามไปด้วย<br>
+          กุ้ง หอย ปู ปลา ที่เป็นแหล่งอาหารขาดแคลน<br>
+          ระบบนิเวศเสีย ไม่มีปะการังสวยๆ ให้ได้ชื่นชม<br>
+          กระทบไปยังเศรษฐกิจของประเทศ<br>
+          ดังนั้นถ้าปะการังหายไป <br>
+          สมดุลชีวิตเราก็จะขาดหายไปด้วย<br>
+          อย่าปล่อยให้ต้องเป็นแบบนั้นเลย
+        </div>
+        <b class="text-center" id="t22">
+          <strong style="font-size: 2.4vw;">การอนุรักษ์ปะการัง</strong><br>
+          เมื่อเราทราบถึงความสำคัญของปะการัง<br>
+          และรู้ถึงเหตุการณ์การทำลายแนวปะการังแล้ว<br>
+          <br>
+          ทุกคนสามารถที่จะช่วยกันอนุรักษ์<br>
+          ดูแลแนวปะการังของเราได้ไม่ยาก
+        </b>
+        <a href="touristConserve.html"><img id="t23" class="infoButton" src="btn1.webp" style="cursor: pointer;">
+        </a>
+        <a href="fisherConserve.html"><img id="t24" class="infoButton" src="btn2.webp" style="cursor: pointer;">
+        </a>
+        <b class="text-center" id="t25">
+          โลกของเรามีพื้นที่ใต้ท้องทะเล<br>
+          มากถึง 71 เปอร์เซ็นต์ของพื้นบนโลก <br>
+          ซึ่งมีแนวปะการังที่อุดมไปด้วยสัตว์น้ำ<br>
+          และพืชน้ำ ที่เป็นระบบนิเวศสำคัญต่อมนุษย์<br>
+          แต่ขณะนี้แนวปะการังกำลังถูกคุกคามและเสียหาย<br>
+          ซึ่งส่งผลต่อสิ่งมีชีวิตที่กำลังพึ่งพาปะการังทั้งหลาย<br>
+        </b>
+        <b id="t26">
+          <strong style="font-size: 2.4vw;">หน่วยงานที่เกี่ยวข้อง</strong><br>
+          กรมทรัพยากรทางทะเลและชายฝั่ง<br>
+          กระทรวงทรัพยากรธรรมชาติและสิ่งแวดล้อม<br>
+          เลขที่ 120 หมู่ที่ 3 ชั้นที่ 5-9 อาคารรัฐประศาสนภักดี <br>
+          ศูนย์ราชการเฉลิมพระเกียรติ ๘๐ พรรษา <br>
+          ๕ ธันวาคม ๒๕๕๐ <br>
+          ถนนแจ้งวัฒนะ แขวงทุ่งสองห้อง เขตหลักสี่<br>
+          กรุงเทพมหานคร 10210<br>
+          (+66) 2141 1296-99
+        </b>
+          <!-- Your share button code -->
+        <div id="share-butt">
+          <a class="btn-floating btn btn-tw"  role="button" title="Share on facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fifcoralisgone.netlify.app%2F&amp;src=sdkpreparse" class="fb-xfbml-parse-ignore" rel="noopener"><i class="fab fa-2x fa-facebook"></i></a>
+          <a class="btn-floating btn btn-tw"  role="button" title="Share on twitter" href="https://twitter.com/intent/tweet?url=https://ifcoralisgone.netlify.app" rel="noopener"><i class="fab fa-2x fa-twitter"></i></a>
+        
+        </div>
+
+        <img id="t27" class="infoButton" src="btn3.webp" style="cursor: pointer; " onclick="location.href='game6.html'">
+          <img id="t28" class="infoButton" src="btn4.webp" style="cursor: pointer;" onclick="location.href='game1.html'">
+        <img class="arrow arr1" src="Arrow.webp" onclick="showPopup('staghorn')">
+        <div class="card overflow-auto infoPopup" id="staghorn" style="max-height: 40vw;">
+          <div class="container">
+            <div class="row">
+              <div class="col-7 p-3">
+                <img class="p-0 popupImg" src="staghornInfo.webp">
+              </div>
+              <div class="col-5 text-sm-left pt-4 info">
+                <button id="close" onclick="hidePopup('staghorn')"><i class="far fa-times-circle" aria-hidden="true"></i>
+                </button>
+                <h4 style="color: #17bba7;font-weight: 1000;">ปะการังเขากวาง</h4>
+                  <p style="font-weight: 600;">ลักษณะของปะการังชนิดนี้จะคล้ายๆกับเขากวางตามชื่อ
+                    แต่ปะการังเขากวางนั้นก็มีหลายชนิดมีทั้งแบบก้านยาวและแบบก้านสั้น
+                    ปะการังเขากวางนั้นเป็นปะการังที่มีความบอบบางและหักได้ง่าย
+                    จึงเป็นปะการังที่เมื่อพบเห็นแล้วควรให้ความระวังไม่ไปถูกหรือเตะโดนปะการังจนหักได้
+                    ปะการังเขากวางสามารถพบได้ทั่วไปตามแนวปะการังน้ำตื้นที่เกาะทะลุ</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <img class="arrow arr2" src="Arrow.webp" onclick="showPopup('boulder')">
+        <div class="card overflow-auto infoPopup" id="boulder" style="max-height: 40vw;">
+          <div class="container">
+            <div class="row">
+              <div class="col-7 p-3">
+                <img class="p-0 popupImg" src="boulderInfo.webp">
+              </div>
+              <div class="col-5 text-sm-left pt-4 info">
+                <button id="close" onclick="hidePopup('boulder')"><i class="far fa-times-circle" aria-hidden="true"></i>
+                </button>
+                <h4 style="color: #17bba7;font-weight: 1000;">ปะการังโขด</h4>
+                  <p style="font-weight: 600;">
+                    นับเป็นปะการังชนิดที่พบทั่วไปและจำนวนมากที่สุดชนิดหนึ่งในบริเวณหมู่เกาะทะเลใต้
+                    ทั้งนี้ส่วนหนึ่งน่าจะมาจากความสามารถในการกำจัดตะกอนของปะการังโขด คือ
+                    ปะการังโขดจะสร้างเมือกมาปกคลุมตัวเองเพื่อดักตะกอน แล้วจึงขับแผ่นเมือกพร้อมตะกอนออกไป
+                    นอกจากนั้นปะการังโขดยังทนทานต่อภัยธรรมชาติต่างๆ เช่น แรงกระแทกจากคลื่นลมมรสุม
+                    และค่อนข้างทนต่อปรากฏการณ์ฟอกขาว </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <img class="arrow arr3" src="Arrow.webp" onclick="showPopup('foliate')">
+        <div class="card overflow-auto infoPopup" id="foliate" style="max-height: 40vw;">
+          <div class="container">
+            <div class="row">
+              <div class="col-7 p-3">
+                <img class="p-0 popupImg" src="foliateInfo.webp">
+              </div>
+              <div class="col-5 text-sm-left pt-4 info">
+                <button id="close" onclick="hidePopup('foliate')"><i class="far fa-times-circle" aria-hidden="true"></i>
+                </button>
+                <h4 style="color: #17bba7;font-weight: 1000;">ปะการังใบไม้</h4>
+                  <p style="font-weight: 600;">ปะการังใบไม้ เป็นแผ่น มีลักษณะซ้อน ๆ กันเป็นกระจุก คล้ายใบไม้หรือผัก</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <img class="arrow arr4" src="Arrow.webp" onclick="showPopup('table')">
+        <div class="card overflow-auto infoPopup" id="table" style="max-height: 40vw;">
+          <div class="container">
+            <div class="row">
+              <div class="col-7 p-3">
+                <img class="p-0 popupImg" src="tableInfo.webp">
+              </div>
+              <div class="col-5 text-sm-left pt-4 info">
+                <button id="close" onclick="hidePopup('table')"><i class="far fa-times-circle" aria-hidden="true"></i>
+                </button>
+                <h4 style="color: #17bba7;font-weight: 1000;">ปะการังโต๊ะ</h4>
+                  <p style="font-weight: 600;">เป็นกิ่งแน่นทึบ และมีก้านยาว
+                    ลักษณะเหมือนเป็นปะการังเขากวางเล็ก ๆ แต่แผ่ขยายไปทางด้านข้างจนเหมือนโต๊ะ
+                    เป็นกลุ่มที่เติบโตเร็ว
+                    มีหลายสี เช่น เขียวอ่อน ฟ้า ส้ม เป็นปะการังที่มีความบอบบาง แตกหักได้ง่าย</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <img class="arrow arr5" src="Arrow.webp" onclick="showPopup('crusty')">
+        <div class="card overflow-auto infoPopup" id="crusty" style="max-height: 40vw;">
+          <div class="container">
+            <div class="row">
+              <div class="col-7 p-3">
+                <img class="p-0 popupImg" src="crustyInfo.webp">
+              </div>
+              <div class="col-5 text-sm-left pt-4 info">
+                <button id="close" onclick="hidePopup('crusty')"><i class="far fa-times-circle" aria-hidden="true"></i>
+                </button>
+                <h4 style="color: #17bba7;font-weight: 1000;">ปะการังเคลือบ</h4>
+                  <p style="font-weight: 600;">
+                    รูปแบบการเจริญเติบโตที่แบบขยายคลุมตามลักษณะของพื้นผิวซึ่งมักจะยึดติดกับพื้นผิวหินแข็ง
+                  </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <img class="arrow arr6" src="Arrow.webp" onclick="showPopup('mushroom')">
+        <div class="card overflow-auto infoPopup" id="mushroom" style="max-height: 40vw;">
+          <div class="container">
+            <div class="row">
+              <div class="col-7 p-3">
+                <img class="p-0 popupImg" src="mushroomInfo.webp">
+              </div>
+              <div class="col-5 text-sm-left pt-4 info">
+                <button id="close" onclick="hidePopup('mushroom')"><i class="far fa-times-circle" aria-hidden="true"></i>
+                </button>
+                <h4 style="color: #17bba7;font-weight: 1000;">ปะการังเห็ด</h4>
+                  <p style="font-weight: 600;">ปะการังเห็ด (Mushroom Coral) อาศัยอยู่แบบเดี่ยว ลักษณะคล้ายดอกเห็ดรูปกลม
+                    ตอนยังเล็กจะมีก้านยึดติดกับพื้น เมื่อโตขึ้นจะหลุดออกมาอยู่อิสระบนพื้นทะเล
+                    หากอยู่ในน้ำตื้น มักมีสีแดงอมม่วง ส่วนที่อยู่ลึกลงไปมีสีน้ำตาล ปะการังเห็ดชนิดนี้
+                    เป็นชนิดที่พบได้บ่อยมากในแนวปะการัง ทั้งในอ่าวไทย และฝั่งทะเลอันดามัน
+                  </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <img class="arrow arr7" src="Arrow.webp" onclick="showPopup('hard')">
+        <div class="card overflow-auto infoPopup" id="hard" style="max-height: 40vw;">
+          <div class="container">
+            <div class="row">
+              <div class="col-7 p-3">
+                <img class="p-0 popupImg" src="hardInfo.webp">
+              </div>
+              <div class="col-5 text-sm-left pt-4 info">
+                <button id="close" onclick="hidePopup('hard')"><i class="far fa-times-circle" aria-hidden="true"></i>
+                </button>
+                <h4 style="color: #17bba7;font-weight: 1000;">ปะการังแข็ง</h4>
+                  <p style="font-weight: 600;">
+                    เป็นสัตว์ทะเลที่สามารถดึงหินปูนในน้ำทะเลมาสร้างเป็นบ้านให้ตัวอันอ่อนนุ่มของมันอาศัยหลบภัย
+                    บ้านหินปูนจะถูกสร้างขึ้นใหม่เรื่อยๆ ขยายขนาดออกไปเพื่อยึดครองอาณาเขตให้ได้มากที่สุด
+                    เพราะการยึดครองพื้นที่เป็นเครื่องยืนยันความอยู่รอดของพวกมัน
+                  </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <img class="arrow arr8" src="Arrow.webp" onclick="showPopup('soft')">
+        <div class="card overflow-auto infoPopup" id="soft" style="max-height: 40vw;">
+          <div class="container">
+            <div class="row">
+              <div class="col-7 p-3">
+                <img class="p-0 popupImg" src="softInfo.webp">
+              </div>
+              <div class="col-5 text-sm-left pt-4 info">
+                <button id="close" onclick="hidePopup('soft')"><i class="far fa-times-circle" aria-hidden="true"></i>
+                </button>
+                <h4 style="color: #17bba7;font-weight: 1000;">ปะการังอ่อน</h4>
+                  <p style="font-weight: 600;">
+                    ปะการังอ่อนได้ลดรูปโครงสร้างภายในที่มีส่วนประกอบของแคลเซียมคาร์บอเนตลง ปะการังอ่อนบางชนิดนุ่มมากจนสามารถเคลื่อนไหวไปตามแรงของกระแสน้ำได้
+                    ปะการังอ่อนมักมีรูปร่างหนา และสีสดใส เช่น แดง ชมพู เหลือง ม่วง เป็นต้น
+                    เมื่อปะการังอ่อนตายลงโครงสร้างต่างๆ ที่เห็นจะสูญสลายไปเกือบหมด
+                  </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <img class="arrow arr9" src="Arrow.webp" onclick="showPopup('gorgonian')">
+        <div class="card overflow-auto infoPopup" id="gorgonian" style="max-height: 40vw;">
+          <div class="container">
+            <div class="row">
+              <div class="col-7 p-3">
+                <img class="p-0 popupImg" src="gorgonianInfo.webp">
+              </div>
+              <div class="col-5 text-sm-left pt-4 info">
+                <button id="close" onclick="hidePopup('gorgonian')"><i class="far fa-times-circle" aria-hidden="true"></i>
+                </button>
+                <h4 style="color: #17bba7;font-weight: 1000;">กัลปังหา</h4>
+                  <p style="font-weight: 600;">กะละปังหา หรือ กัลปังหา (ยืมมาจากภาษามลายูคำว่า "kalam pangha")
+                    เป็นสัตว์ทะเลไม่มีกระดูกสันหลัง แต่ละตัวมีขนาดเล็กมาก รูปร่างคล้ายทรงกระบอกหรือรูปถ้วย
+                    จัดอยู่ในพวกเดียวกับปะการัง กะละปังหาประกอบด้วย 2 ส่วนคือ ตัวกะละปังหา (โพลิป)
+                    ตัวของกะละปังหานี้มีลักษณะคล้ายดอกไม้ทะเลขนาดเล็ก มีเนื้อเยื่ออ่อนนุ่ม และมีหนวดรอบปากจำนวนแปดเส้น
+                    ฝังและกระจายตัวอยู่ตามโครงสร้างกะละปังหา
+                    และอีกส่วนเป็นส่วนโครงสร้างที่เป็นกิ่งแตกกิ่งก้านคล้ายพัดและซี่หวี
+                    แล้วแต่ชนิดกิ่งโครงสร้างนี้ตัวกะละปังหาสร้างขึ้นมาเพื่อรองรับตัวเองและเป็นสารเขาจำพวกสัตว์
+                  </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-4 container-img-r1">
+      <img id="img-r1-1" src="ปะการังนิ่ง/ปะการังเขากวาง.webp" alt="">
+      <img id="img-r1-2" src="ปะการังนิ่ง/หิน-01.webp" alt="">
+      <img id="img-r1-3" src="ปะการัง กัลปังหา + ใบไม้ ใหม่/กัลปังหา.webp" alt="">
+      <img id="img-r1-4" src="ปะการัง ฟองน้ำ(แก้ดำ)/พุ่มสีเขียว.webp" alt="">
+      <img id="img-r1-5" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp" alt="">
+      <img id="img-r1-6" src="ปลาดาวขยับ.webp" alt="">
+      <img id="img-free-1" src="หอยเม่น.webp" alt="">
+      <img id="img-free-2" src="ปะการังนิ่ง/เงาน้ำ.webp">
+    </div>
+
+    <div class="col-4 container-img-l2">
+      <img id="img-l2-1" src="ปะการัง กัลปังหา + ใบไม้ ใหม่/กัลปังหา.webp">
+      <img id="img-l2-2" src="ปะการังนิ่ง/เงาน้ำ.webp">
+      <img id="img-l2-3" src="ปะการังนิ่ง/เงาน้ำ.webp">
+      <img id="img-l2-4" src="เต่า.webp">
+      <img id="img-l2-5" src="ปักเป้า.webp">
+      <img id="Title2" src="Title2.webp">
+    </div>
+
+    <div class="col-4 container-img-r2">
+      <img id="img-r2-10" src="ปะการังนิ่ง/เงาน้ำ.webp">
+      <img id="img-r2-1" src="ปะการัง กัลปังหา + ใบไม้ ใหม่/กัลปังหา.webp" alt="">
+      <img id="img-r2-2" src="ปะการังนิ่ง/หิน-02.webp" alt="">
+      <img id="img-r2-3" src="ปะการังนิ่ง/ปะการังโต๊ะ.webp" alt="">
+      <img id="img-r2-4" src="ปะการังนิ่ง/ปะการังโต๊ะ.webp" alt="">
+      <img id="img-r2-5" src="ปะการัง ฟองน้ำ(แก้ดำ)/พุ่มสีเขียว.webp" alt="">
+      <img id="img-r2-6" src="ปะการัง ฟองน้ำ(แก้ดำ)/พุ่มสีเขียว.webp" alt="">
+      <img id="img-r2-7" src="ปะการังนิ่ง/หิน-01.webp" alt="">
+      <img id="img-r2-8" src="ปลาดาวขยับ.webp" alt="">
+      <img id="img-r2-9" src="ปะการัง ฟองน้ำ(แก้ดำ)/พุ่มสีเขียว.webp" alt="">
+      <img id="img-r2-11" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp" alt="">
+      <img id="img-r2-12" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp" alt="">
+      <img id="img-r2-13" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp" alt="">
+      <div class="fish-r2">
+        <img id="img-fish-r2-1" src="ฝูงปลานง.webp">
+        <img id="img-fish-r2-2" src="ฝูงปลานง.webp">
+        <img id="img-fish-r2-3" src="ฝูงปลานง.webp">
+      </div>
+    </div>
+
+    <div class="col-4 container-img-l3">
+      <img id="img-l3-1" src="ปะการังนิ่ง/เงาน้ำ.webp">
+      <img id="img-l3-3" src="ปะการังนิ่ง/หิน-01.webp">
+      <img id="img-l3-6" src="ปะการังแผ่นใบไม้เขี๊ยวเขียว.webp">
+      <img id="img-l3-2" src="ปะการังนิ่ง/หิน-01.webp">
+      <img id="img-l3-4" src="ปะการังนิ่ง/หิน-02.webp">
+      <img id="img-l3-5" src="ปะการังนิ่ง/หิน-02.webp">
+      <img id="img-l3-7" src="ปะการังแผ่นใบไม้เขี๊ยวเขียว.webp">
+      <img id="img-l3-8" src="ปะการังแผ่นใบไม้เขี๊ยวเขียว.webp">
+      <img id="img-l3-9" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp">
+      <img id="img-l3-10" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp">
+      <img id="img-l3-11" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp">
+      <img id="img-l3-12" src="ตุ่มบนหิน.webp">
+      <img id="img-l3-13" src="ตุ่มบนหิน.webp">
+      <img id="img-l3-14" src="ตุ่มบนหิน.webp">
+      <img id="img-l3-15" src="หมึก.webp">
+      <div class="fish-l1">
+        <img class="centerFish" src="https://www.kirupa.com/icon/1f600.svg">
+        <img class="img-fish-l1-1" src="ฝูงปลาส้ม.webp">
+        <img class="img-fish-l1-2" src="ฝูงปลาส้ม.webp">
+      </div>
+        <img class="img-fish-r3" src="ปักเป้า.webp">
+      
+        <div class="fish-r4">
+          <img id="img-fish-r4-1" src="ฝูงปลานง.webp">
+          <img id="img-fish-r4-2" src="ฝูงปลานง.webp">
+          <img id="img-fish-r4-3" src="ฝูงปลานง.webp">
+        </div>
+        <div class="fish-r5">
+          <img id="img-fish-r5-1" src="ฝูงปลานง.webp">
+          <img id="img-fish-r5-2" src="ฝูงปลานง.webp">
+        </div>
+    </div>
+
+    <div class="col-4 container-img-r3">
+      <img id="img-r3-1" src="ปะการังนิ่ง/หิน-02.webp">
+      <img id="img-r3-2" src="ปะการังนิ่ง/หิน-02.webp">
+      <img id="img-r3-3" src="ปะการัง ฟองน้ำ(แก้ดำ)/ปะการังดอกไม้.webp">
+      <img id="img-r3-4" src="ปะการัง ฟองน้ำ(แก้ดำ)/ปะการังดอกไม้.webp">
+      <img id="img-r3-5" src="ปะการัง ฟองน้ำ(แก้ดำ)/ปะการังดอกไม้.webp">
+      <img id="img-r3-6" src="ปะการัง ฟองน้ำ(แก้ดำ)/สาหร่าย2.webp">
+      <img id="img-r3-7" src="ปะการัง ฟองน้ำ(แก้ดำ)/สาหร่าย2.webp">
+      <img id="img-r3-8" src="ปะการัง ฟองน้ำ(แก้ดำ)/สาหร่าย2.webp">
+      <img id="img-r3-9" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp">
+      <img id="img-r3-10" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp">
+
+    </div>
+
+    <div class="col-4 container-img-l4">
+      <img id="img-l4-2" src="ปะการังนิ่ง/หิน-03.webp">
+      <img id="img-l4-9" src="ปะการังนิ่ง/ปะการังโต๊ะ.webp">
+      <img id="img-l4-10" src="ปะการังนิ่ง/ปะการังโต๊ะ.webp">
+      <img id="img-l4-8" src="ปะการังนิ่ง/ปะการังเคลือบ.webp">
+      <img id="img-l4-7" src="ปะการังนิ่ง/ปะการังเคลือบ.webp">
+      <img id="img-l4-6" src="ปะการังนิ่ง/ปะการังเคลือบ.webp">
+      <img id="img-l4-5" src="ปะการังนิ่ง/ปะการังโต๊ะ.webp">
+      <img id="img-l4-1" src="ปะการังนิ่ง/หิน-03.webp">
+      <img id="img-l4-4" src="ปะการังนิ่ง/ปะการังเคลือบ.webp">
+      <img id="img-l4-3" src="ปะการังนิ่ง/ปะการังเคลือบ.webp">
+      <img id="img-l4-11" src="ปะการังนิ่ง/ปะการังโขด.webp">
+      <img id="img-l4-12" src="ปะการัง กัลปังหา + ใบไม้ ใหม่/กัลปังหา.webp">
+      <img id="img-l4-13" src="ปะการัง กัลปังหา + ใบไม้ ใหม่/กัลปังหา.webp">
+      <img id="img-l4-14" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp">
+      <img id="img-l4-15" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp">
+      <img id="img-l4-16" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp">
+      <img id="img-l4-17" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp">
+      <img id="img-l4-18" src="ปะการังนิ่ง/เงาน้ำ.webp">
+      <img id="img-l4-22" src="ปะการัง ฟองน้ำ(แก้ดำ)/สาหร่าย2.webp">
+      <img id="img-l4-21" src="สาหร่าย.webp">
+
+      <img id="img-l4-19" src="ปะการังนิ่ง/ปะการังเดี่ยว.webp">
+      <img id="img-l4-20" src="ปะการังนิ่ง/ปะการังเดี่ยว.webp">
+    </div>
+
+    <div class="col-4 container-img-r4">
+      <img id="img-r4-1" src="ปะการังนิ่ง/หิน-01.webp">
+      <img id="img-r4-2" src="ปะการังนิ่ง/ปะการังโขด.webp">
+      <img id="img-r4-3" src="ปะการังนิ่ง/ปะการังโขด.webp">
+      <img id="img-r4-4" src="ปะการัง กัลปังหา + ใบไม้ ใหม่/กัลปังหา.webp">
+      <img id="img-r4-5" src="ปะการัง กัลปังหา + ใบไม้ ใหม่/กัลปังหา.webp">
+      
+      <img class="img-fish-l3" src="ปักเป้า.webp">
+
+    </div>
+
+    <div class="col-4 container-img-l5">
+      <img id="img-l5-2" src="ปะการังนิ่ง/ปะการังโขด.webp">
+      <img id="img-l5-1" src="ปะการังนิ่ง/หิน-01.webp">
+      <img id="img-l5-4" src="ปะการังนิ่ง/ปะการังโขด.webp">
+      <img id="img-l5-3" src="ปะการังนิ่ง/ปะการังโขด.webp">
+      <img id="img-l5-5" src="ปะการังนิ่ง/หิน-02.webp">
+      <img id="img-l5-9" src="ปะการังนิ่ง/ปะการังโต๊ะ.webp">
+      <img id="img-l5-8" src="ปะการังนิ่ง/ปะการังโต๊ะ.webp">
+      <img id="img-l5-7" src="ปะการังนิ่ง/ปะการังโต๊ะ.webp">
+      <img id="img-l5-6" src="ปะการังนิ่ง/ปะการังโต๊ะ.webp">
+      <img id="img-l5-10" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp">
+      <img id="img-l5-11" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp">
+      <img id="img-l5-12" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp">
+      <img id="img-l5-13" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp">
+      <img id="img-l5-14" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp">
+      <img id="img-l5-15" src="ปะการังนิ่ง/เงาน้ำ.webp">
+      <img id="img-l5-16" src="ปะการังนิ่ง/เงาน้ำ.webp">
+      <div class="fish-l2">
+        <img class="centerFish-l2" src="https://www.kirupa.com/icon/1f600.svg">
+        <img class="img-fish-l2-1" src="ฝูงปลาส้ม.webp">
+        <img class="img-fish-l2-2" src="ฝูงปลาส้ม.webp">
+      </div>
+    </div>
+
+    <div class="col-4 container-img-r5">
+      <img id="img-r5-1" src="ปะการังนิ่ง/หิน-02.webp">
+      <img id="img-r5-2" src="ปะการังนิ่ง/ปะการังเขากวาง.webp">
+      <img id="img-r5-3" src="ปะการังนิ่ง/ปะการังเขากวาง.webp">
+      <img id="img-r5-4" src="ปะการังนิ่ง/ปะการังเขากวาง.webp">
+      <img id="img-r5-6" src="ปะการังนิ่ง/หิน-02.webp">
+      <img id="img-r5-5" src="ปะการังนิ่ง/หิน-03.webp">
+      <img id="img-r5-9" src="ปะการังแผ่นใบไม้เขี๊ยวเขียว.webp">
+      <img id="img-r5-10" src="ปะการังแผ่นใบไม้เขี๊ยวเขียว.webp">
+      <img id="img-r5-7" src="ปะการังแผ่นใบไม้เขี๊ยวเขียว.webp">
+      <img id="img-r5-8" src="ปะการังแผ่นใบไม้เขี๊ยวเขียว.webp">
+      <img id="img-r5-11" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp">
+      <img id="img-r5-12" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp">
+      <img id="img-r5-13" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp">
+      <img id="img-r5-14" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp">
+      <img id="img-r5-15" src="กุ้ง.webp">
+      <div class="fish-r6">
+        <img class="centerFish-r6" src="https://www.kirupa.com/icon/1f600.svg">
+        <img class="img-fish-r6-1" src="ฝูงปลานง.webp">
+        <img class="img-fish-r6-2" src="ฝูงปลานง.webp">
+        <img class="img-fish-r6-3" src="ฝูงปลานง.webp">
+      </div>
+
+    </div>
+
+    <div class="col-4 container-img-r6">
+      <img id="img-r6-1" src="ปะการังนิ่ง/หิน-01.webp">
+      <img id="img-r6-2" src="ปะการังนิ่ง/ปะการังเคลือบ.webp">
+      <img id="img-r6-3" src="ปะการังนิ่ง/ปะการังเคลือบ.webp">
+      <img id="img-r6-4" src="ปะการังนิ่ง/ปะการังเคลือบ.webp">
+      <img id="img-r6-5" src="ปะการังนิ่ง/ปะการังเคลือบ.webp">
+      <img id="img-r6-6" src="ปะการังนิ่ง/ปะการังเคลือบ.webp">
+      <img id="img-r6-7" src="ปะการังนิ่ง/ปะการังเคลือบ.webp">
+      <img id="img-r6-8" src="ปะการังนิ่ง/ปะการังเคลือบ.webp">
+      <img id="img-r6-9" src="ปะการังนิ่ง/ปะการังเคลือบ.webp">
+      <img id="img-r6-10" src="ปะการัง ฟองน้ำ(แก้ดำ)/สาหร่าย2.webp">
+      <div class="fish-nimo-r1">
+        <img class="nimo-r1-1" src="นีโม่แดง.webp">
+        <img class="nimo-r1-2" src="นีโม่แดง.webp">
+        <img class="nimo-r1-3" src="นีโม่แดง.webp">
+      </div>
+    </div>
+    <div class="col-4 container-img-l7">
+      <img id="img-l7-2" src="ปะการังนิ่ง/หิน-02.webp">
+      <img id="img-l7-1" src="ปะการังนิ่ง/หิน-02.webp">
+      <img id="img-l7-7" src="ปะการัง ฟองน้ำ(แก้ดำ)/สาหร่าย2.webp">
+      <img id="img-l7-3" src="ปะการัง กัลปังหา + ใบไม้ ใหม่/กัลปังหา.webp">
+      <img id="img-l7-4" src="ปะการัง กัลปังหา + ใบไม้ ใหม่/กัลปังหา.webp">
+      <img id="img-l7-5" src="ปะการัง กัลปังหา + ใบไม้ ใหม่/กัลปังหา.webp">
+      <img id="img-l7-6" src="ปะการัง กัลปังหา + ใบไม้ ใหม่/กัลปังหา.webp">
+      <img id="img-l7-8" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp">
+      <img id="img-l7-9" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp">
+      <img id="img-l7-10" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp">
+      <img id="img-l7-11" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp">
+      <img id="img-l7-12" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp">
+      <img id="img-l7-13" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp">
+      <img id="img-l7-14" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp">
+      <img id="img-l7-15" src="ปะการังนิ่ง/ปะการังเดี่ยว.webp">
+      <div class="fish-nimo-l1">
+        <img class="nimo-l1-1" src="นีโม่ส้ม.webp">
+        <img class="nimo-l1-2" src="นีโม่ส้ม.webp">
+        <img class="nimo-l1-3" src="นีโม่ส้ม.webp">
+      </div>
+    </div>
+    <div class="col-4 container-img-r7">
+      <img id="img-r7-1" src="ปะการังนิ่ง/หิน-02.webp">
+      <img id="img-r7-2" src="ปะการังนิ่ง/หิน-02.webp">
+      <img id="img-r7-3" src="ปะการัง ฟองน้ำ(แก้ดำ)/พุ่มสีฟ้า.webp">
+      <img id="img-r7-4" src="ปะการัง ฟองน้ำ(แก้ดำ)/พุ่มสีฟ้า.webp">
+      <img id="img-r7-5" src="ปะการัง ฟองน้ำ(แก้ดำ)/พุ่มสีฟ้า.webp">
+      <img id="img-r7-6" src="ปะการัง ฟองน้ำ(แก้ดำ)/พุ่มสีเขียว.webp">
+      <img id="img-r7-7" src="ปะการัง ฟองน้ำ(แก้ดำ)/พุ่มสีเขียว.webp">
+      <img id="img-r7-8" src="ปะการัง ฟองน้ำ(แก้ดำ)/พุ่มสีเขียว.webp">
+      <img id="img-r7-9" src="ปะการัง ฟองน้ำ(แก้ดำ)/พุ่มสีเขียว.webp">
+      <img id="img-r7-10" src="ปะการัง ฟองน้ำ(แก้ดำ)/พุ่มสีเขียว.webp">
+      <img id="img-r7-11" src="หมึก.webp">
+      <div class="fish-nimo-r2">
+        <img class="nimo-r2-1" src="นีโม่ส้ม.webp">
+        <img class="nimo-r2-2" src="นีโม่ส้ม.webp">
+        <img class="nimo-r2-3" src="นีโม่ส้ม.webp">
+      </div>
+      
+    </div>
+    <div class="col-4 container-img-l8">
+      <img id="img-l8-1" src="ปะการังนิ่ง/เงาน้ำ.webp">
+      <img id="img-l8-2" src="ปะการัง ฟองน้ำ(แก้ดำ)/สาหร่าย2.webp">
+      <img id="img-l8-3" src="ปะการัง ฟองน้ำ(แก้ดำ)/สาหร่าย2.webp">
+      <img id="img-l8-4" src="ปะการัง ฟองน้ำ(แก้ดำ)/สาหร่าย2.webp">
+      <img id="img-l8-5" src="ปะการัง ฟองน้ำ(แก้ดำ)/สาหร่าย2.webp">
+      <img id="img-l8-6" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp">
+      <img id="img-l8-7" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp">
+      <div class="fish-nimo-l2">
+          <img class="centerNimo" src="https://www.kirupa.com/icon/1f600.svg">
+          <img class="nimo-l2-1" src="นีโม่แดง.webp">
+          <img class="nimo-l2-2" src="นีโม่แดง.webp">
+      </div>
+      <div class="fish-l4">
+          <img class="centerFish-l4" src="https://www.kirupa.com/icon/1f600.svg">
+          <img class="img-fish-l4-1" src="ฝูงปลาส้ม.webp">
+          <img class="img-fish-l4-2" src="ฝูงปลาส้ม.webp">
+      </div>
+          <img class="nimo-l5" src="นีโม่ส้ม.webp">
+          <img class="nimo-l6" src="นีโม่ส้ม.webp">
+    </div>
+
+    <div class="col-4 container-img-r8">
+      <img id="img-r8-1" src="ปะการังนิ่ง/หิน-01.webp">
+      <img id="img-r8-2" src="ปะการังนิ่ง/เงาน้ำ.webp">
+      <img id="img-r8-6" src="ปะการัง ฟองน้ำ(แก้ดำ)/พุ่มสีฟ้า.webp">
+      <img id="img-r8-7" src="ปะการัง ฟองน้ำ(แก้ดำ)/พุ่มสีฟ้า.webp">
+      <img id="img-r8-12" src="ปะการังแผ่นใบไม้เขี๊ยวเขียว.webp">
+      <img id="img-r8-13" src="ปะการังแผ่นใบไม้เขี๊ยวเขียว.webp">
+      <img id="img-r8-4" src="ปะการัง ฟองน้ำ(แก้ดำ)/พุ่มสีเขียว.webp">
+      <img id="img-r8-3" src="ปะการัง ฟองน้ำ(แก้ดำ)/พุ่มสีเขียว.webp">
+      <img id="img-r8-5" src="ปะการัง ฟองน้ำ(แก้ดำ)/พุ่มสีเขียว.webp">
+      <img id="img-r8-8" src="ปะการัง ฟองน้ำ(แก้ดำ)/สาหร่าย2.webp">
+      <img id="img-r8-9" src="ปะการัง ฟองน้ำ(แก้ดำ)/สาหร่าย2.webp">
+      <img id="img-r8-10" src="ปะการัง ฟองน้ำ(แก้ดำ)/สาหร่าย2.webp">
+      <img id="img-r8-11" src="ปะการัง ฟองน้ำ(แก้ดำ)/สาหร่าย2.webp">
+      <img id="img-r8-14" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp">
+      <img id="img-r8-15" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp">
+      <img id="img-r8-16" src="พะยูน.webp">
+      <img id="img-r8-17" src="พะยูน.webp">
+      <img id="img-r8-18" src="กุ้ง.webp">
+      <div class="fish-r8">
+        <img class="centerFish-r8" src="https://www.kirupa.com/icon/1f600.svg">
+        <img class="img-fish-r8-1" src="ฝูงปลาส้ม.webp">
+        <img class="img-fish-r8-2" src="ฝูงปลาส้ม.webp">
+      </div>
+    </div>
+    <div class="col-4 container-img-l9">
+      <img id="img-l9-1" src="ปะการังนิ่ง/หิน-02.webp">
+      <img id="img-l9-20" src="เต่า.webp">
+      <img id="img-l9-6" src="ปะการัง ฟองน้ำ(แก้ดำ)/พุ่มสีเขียว.webp">
+      <img id="img-l9-7" src="ปะการัง ฟองน้ำ(แก้ดำ)/พุ่มสีเขียว.webp">
+      <img id="img-l9-3" src="ปะการัง ฟองน้ำ(แก้ดำ)/พุ่มสีเขียว.webp">
+      <img id="img-l9-4" src="ปะการัง ฟองน้ำ(แก้ดำ)/พุ่มสีเขียว.webp">
+      <img id="img-l9-5" src="ปะการัง ฟองน้ำ(แก้ดำ)/พุ่มสีเขียว.webp">
+      <img id="img-l9-8" src="ปะการัง ฟองน้ำ(แก้ดำ)/ปะการังหลอด.webp">
+      <img id="img-l9-9" src="ปะการัง ฟองน้ำ(แก้ดำ)/ปะการังหลอด.webp">
+      <img id="img-l9-2" src="ปะการังนิ่ง/หิน-01.webp">
+      <img id="img-l9-11" src="ปะการัง กัลปังหา + ใบไม้ ใหม่/กัลปังหา.webp">
+      <img id="img-l9-10" src="ปะการัง ฟองน้ำ(แก้ดำ)/ปะการังดอกไม้.webp">
+      <img id="img-l9-12" src="ปะการัง กัลปังหา + ใบไม้ ใหม่/กัลปังหา.webp">
+      <img id="img-l9-13" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp">
+      <img id="img-l9-16" src="ปลาดาวขยับ.webp">
+      <img id="img-l9-17" src="ปะการังนิ่ง/ปะการังเดี่ยว.webp">
+      <img id="img-l9-18" src="ปะการังนิ่ง/ปะการังเดี่ยว.webp">
+      <img id="img-l9-19" src="เต่า.webp">
+      <img id="img-l9-14" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp">
+      <img id="img-l9-15" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp">
+      <img class="nimo-l7" src="นีโม่ส้ม.webp">
+      <img class="nimo-l8" src="นีโม่แดง.webp">
+    </div>
+    <div class="col-4 container-img-r9">
+      <img id="img-r9-4" src="ปะการัง ฟองน้ำ(แก้ดำ)/ปะการังหลอด.webp">
+      <img id="img-r9-1" src="ปะการังนิ่ง/หิน-02.webp">
+      <img id="img-r9-2" src="ปะการังนิ่ง/ปะการังเขากวาง.webp">
+      <img id="img-r9-3" src="ปะการัง ฟองน้ำ(แก้ดำ)/ปะการังดอกไม้.webp">
+      <img id="img-r9-8" src="ปะการังนิ่ง/ปะการังโต๊ะ.webp">
+      <img id="img-r9-7" src="ปะการังนิ่ง/ปะการังโต๊ะ.webp">
+      <img id="img-r9-5" src="ปะการังนิ่ง/ปะการังโต๊ะ.webp">
+      <img id="img-r9-6" src="ปะการังนิ่ง/ปะการังโต๊ะ.webp">
+      <img id="img-r9-9" src="ปะการังนิ่ง/หิน-01.webp">
+      <img id="img-r9-11" src="ปะการังแผ่นใบไม้เขี๊ยวเขียว.webp">
+      <img id="img-r9-10" src="ปะการังแผ่นใบไม้เขี๊ยวเขียว.webp">
+      <img id="img-r9-12" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp">
+      <img id="img-r9-13" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp">
+      <img id="img-r9-14" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp">
+      <img id="img-r9-15" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp">
+      <img id="img-r9-16" src="ปะการัง ฟองน้ำ(แก้ดำ)/ปะการังดอกไม้.webp">
+      <div class="fish-r7">
+        <img id="img-fish-r7-1" src="ฝูงปลานง.webp">
+        <img id="img-fish-r7-2" src="ฝูงปลานง.webp">
+        <img id="img-fish-r7-3" src="ฝูงปลานง.webp">
+      </div>
+    </div>
+    <div class="col-4 container-img-l10">
+      <img id="img-l10-1" src="ปะการังนิ่ง/หิน-02.webp">
+      <img id="img-l10-4" src="ปะการังนิ่ง/ปะการังเขากวาง.webp">
+      <img id="img-l10-2" src="ปะการังนิ่ง/ปะการังเขากวาง.webp">
+      <img id="img-l10-3" src="ปะการังนิ่ง/ปะการังเขากวาง.webp">
+      <img id="img-l10-5" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp">
+      <img id="img-l10-6" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp">
+      <img id="img-l10-7" src="diving-boy.webp">
+      <img id="img-l10-9" src="หอยชมพู.webp">
+      <img id="img-l10-10" src="หอยส้ม.webp">
+      <img id="img-l10-8" src="diving-girl.webp">
+    </div>
+    <div class="col-4 container-img-r10">
+      <img id="img-r10-2" src="ปะการังนิ่ง/หิน-03.webp">
+      <img id="img-r10-3" src="ปะการังนิ่ง/ปะการังโต๊ะ.webp">
+      <img id="img-r10-4" src="ปะการังนิ่ง/ปะการังโต๊ะ.webp">
+      <img id="img-r10-5" src="ปะการังนิ่ง/ปะการังเคลือบ.webp">
+      <img id="img-r10-6" src="ปะการังนิ่ง/ปะการังเคลือบ.webp">
+      <img id="img-r10-7" src="ปะการังนิ่ง/ปะการังเคลือบ.webp">
+      <img id="img-r10-8" src="ปะการังนิ่ง/ปะการังโต๊ะ.webp">
+      <img id="img-r10-1" src="ปะการังนิ่ง/หิน-03.webp">
+      <img id="img-r10-9" src="ปะการังนิ่ง/ปะการังเคลือบ.webp">
+      <img id="img-r10-10" src="ปะการังนิ่ง/ปะการังเคลือบ.webp">
+      <img id="img-r10-11" src="ปะการังนิ่ง/ปะการังโขด.webp">
+      <img id="img-r10-12" src="ปะการัง กัลปังหา + ใบไม้ ใหม่/กัลปังหา.webp">
+      <img id="img-r10-13" src="ปะการัง กัลปังหา + ใบไม้ ใหม่/กัลปังหา.webp">
+      <img id="img-r10-14" src="ปะการังนิ่ง/เงาน้ำ.webp">
+    </div>
+    <div class="col-4 container-img-l11">
+      <img id="img-l11-1" src="ปะการังตาย/ปะการังเขากวางตาย.webp">
+      <img id="img-l11-2" src="ปะการังตาย/ปะการังเดี่ยว.webp">
+      <img id="img-l11-3" src="ปะการังตาย/ปะการังเขากวางง.webp">
+      <img id="img-l11-4" src="ปะการังตาย/ปลาตาย.webp">
+    </div>
+    <div class="col-4 container-img-r11">
+      <img id="img-r11-1" src="ปะการังนิ่ง/หิน-02.webp">
+      <img id="img-r11-2" src="ปะการังตาย/ปะการังเขากวางตาย.webp">
+    </div>
+    <div class="col-4 container-img-l12">
+      <img id="img-l12-1" src="ปะการังนิ่ง/หิน-02.webp">
+      <img id="img-l12-2" src="ปะการังตาย/ปะการังเขากวางตาย.webp">
+    </div>
+    <div class="col-4 container-img-r12">
+      <img id="img-r12-1" src="ปะการังนิ่ง/หิน-02.webp">
+      <img id="img-r12-2" src="ปะการังตาย/ปลาตาย.webp">
+      <img id="img-r12-3" src="ปะการังตาย/ปลาตาย.webp">
+      <img id="img-r12-4" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp">
+      <img id="img-r12-5" src="เรือนักท่องเที่ยว.webp">
+      <img id="img-r12-6" src="เรือประมง.webp">
+    </div>
+    <div class="col-4 container-img-l13">
+      <!--grey background-->
+      <div class="mother-bg">
+        <img id="bg2" src="ทรายเดสทอป+โทรศัพ/ทรายเดสทอปเสียครึ่งล่าง.webp">
+        <img id="bg3" src="ทรายเดสทอป+โทรศัพ/ทรายเดสทอปเสียJPEG.jpg">
+        <img id="bg4" src="ทรายเดสทอป+โทรศัพ/ทรายเดสทอปเสียครึ่งบน.webp">
+      </div>
+      <!--grey background-->
+      <img id="img-l13-1" src="ปะการังนิ่ง/หิน-01.webp">
+      <img id="img-l13-2" src="ปะการังตาย/ปะการังแผ่นใบไม้.webp">
+      <img id="img-l13-3" src="ปะการังตาย/ปะการังหลอด.webp">
+      <img id="img-l13-4" src="ปะการังตาย/ปะการังแผ่นใบไม้ตาย.webp">
+      <img id="img-l13-5" src="ปะการังตาย/ปะการังแผ่นใบไม้.webp">
+      <img id="img-l13-6" src="ปะการังตาย/ปลาตาย.webp">
+      <img id="img-l13-7" src="ปะการังตาย/เศษ.webp">
+      <img id="img-l13-8" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp">
+    </div>
+    <div class="col-4 container-img-r14">
+      <img id="img-r14-1" src="ปะการังตาย/ปะการังเขากวางตาย.webp">
+      <img id="img-r14-2" src="ปะการังตาย/ปะการังเขากวางง.webp">
+      <img id="img-r14-3" src="ปะการังตาย/ปะการังโต๊ะ.webp">
+      <img id="img-r14-4" src="ปะการังตาย/ปลาตาย.webp">
+      <img id="img-r14-5" src="ปะการังตาย/เศษ.webp">
+    </div>
+
+    <div class="col-4 container-img-r15">
+      <img id="img-r15-1" src="ปะการังตาย/ปะการังเคลือบ.webp">
+      <img id="img-r15-2" src="ปะการังตาย/ปะการังเคลือบ.webp">
+      <img id="img-r15-3" src="ปะการังตาย/ปะการังเคลือบ.webp">
+      <img id="img-r15-4" src="ปะการังนิ่ง/หิน-03.webp">
+      <img id="img-r15-5" src="ปะการังนิ่ง/หิน-01.webp">
+      <img id="img-r15-6" src="ปะการังนิ่ง/หิน-01.webp">
+      <img id="img-r15-7" src="ปะการังตาย/ปะการังหลอด.webp">
+      <img id="img-r15-8" src="ปะการังตาย/ปะการังหลอด.webp">
+      <img id="img-r15-9" src="ปะการังตาย/ปะการังโขด.webp">
+    </div>
+    <div class="col-4 container-img-l15">
+      <img id="img-l15-1" src="ปะการังนิ่ง/หิน-02.webp">
+      <img id="img-l15-2" src="ปะการังตาย/ปะการังเขากวางง.webp">
+      <img id="img-l15-3" src="ปะการังตาย/ปลาตาย.webp">
+    </div>
+    <div class="col-4 container-img-l16">
+      <img id="img-l16-1" src="ปะการังนิ่ง/หิน-03.webp">
+      <img id="img-l16-2" src="ปะการังนิ่ง/ปะการังโต๊ะ.webp">
+      <img id="img-l16-3" src="ปะการังนิ่ง/ปะการังโขด.webp">
+      <img id="img-l16-4" src="ปะการังนิ่ง/ปะการังเคลือบ.webp">
+      <img id="img-l16-5" src="ปะการังนิ่ง/ปะการังเคลือบ.webp">
+      <img id="img-l16-6" src="ปะการังนิ่ง/ปะการังเคลือบ.webp">
+      <img id="img-l16-7" src="ปะการังนิ่ง/ปะการังโต๊ะ.webp">
+      <img id="img-l16-8" src="ปะการังนิ่ง/หิน-03.webp">
+      <img id="img-l16-9" src="ปะการังนิ่ง/ปะการังเคลือบ.webp">
+      <img id="img-l16-10" src="ปะการังนิ่ง/ปะการังเคลือบ.webp">
+      <img id="img-l16-11" src="ปะการัง กัลปังหา + ใบไม้ ใหม่/กัลปังหา.webp">
+      <div class="fish-l16">
+        <img id="img-free-l16-1" src="ฝูงปลาส้ม.webp">
+        <img id="img-free-l16-2" src="ฝูงปลาส้ม.webp">
+      </div>
+    </div>
+    <div class="col-4 container-img-r16">
+      <img id="img-r16-1" src="ปะการัง ฟองน้ำ(แก้ดำ)/สาหร่าย2.webp">
+      <img id="img-r16-2" src="ปะการัง ฟองน้ำ(แก้ดำ)/สาหร่าย2.webp">
+      <img id="img-r16-3" src="ปะการัง ฟองน้ำ(แก้ดำ)/สาหร่าย2.webp">
+      <img id="img-r16-4" src="ปะการัง ฟองน้ำ(แก้ดำ)/สาหร่าย2.webp">
+      <img id="img-r16-5" src="ปะการัง ฟองน้ำ(แก้ดำ)/สาหร่าย2.webp">
+      <img id="img-r16-6" src="ปะการัง ฟองน้ำ(แก้ดำ)/สาหร่าย2.webp">
+    </div>
+    <div class="col-4 container-img-l17">
+      <img id="img-l17-1" src="ปะการังนิ่ง/หิน-02.webp">
+      <img id="img-l17-2" src="ปะการัง ฟองน้ำ(แก้ดำ)/พุ่มสีเขียว.webp">
+      <img id="img-l17-3" src="ปะการัง ฟองน้ำ(แก้ดำ)/พุ่มสีเขียว.webp">
+      <img id="img-l17-4" src="ปะการัง ฟองน้ำ(แก้ดำ)/พุ่มสีเขียว.webp">
+      <img id="img-l17-5" src="ปะการัง ฟองน้ำ(แก้ดำ)/พุ่มสีเขียว.webp">
+      <img id="img-l17-6" src="ปะการัง ฟองน้ำ(แก้ดำ)/พุ่มสีเขียว.webp">
+      <img id="img-l17-7" src="ปะการัง ฟองน้ำ(แก้ดำ)/ฟองน้ำ.webp">
+      <img id="img-l17-8" src="กุ้ง.webp">
+      <div class="fish-l17">
+        <img id="img-free-l17-1" src="ฝูงปลานง.webp">
+        <img id="img-free-l17-2" src="ฝูงปลานง.webp">
+      </div>
+        <img class="nimo-l9" src="นีโม่ส้ม.webp">
+        <img class="nimo-l10" src="นีโม่แดง.webp">
+    </div>
+
+    <div class="col-4 container-img-r17">
+      <img id="img-r17-1" src="ปะการังนิ่ง/หิน-01.webp">
+      <img id="img-r17-2" src="ปะการังนิ่ง/หิน-02.webp">
+      <img id="img-r17-3" src="ปะการังนิ่ง/หิน-02.webp">
+      <img id="img-r17-4" src="ปะการัง ฟองน้ำ(แก้ดำ)/พุ่มสีฟ้า.webp">
+      <img id="img-r17-5" src="ปะการัง ฟองน้ำ(แก้ดำ)/พุ่มสีฟ้า.webp">
+      <img id="img-r17-6" src="ปะการัง ฟองน้ำ(แก้ดำ)/พุ่มสีฟ้า.webp">
+      <img id="img-r17-7" src="ปะการัง ฟองน้ำ(แก้ดำ)/พุ่มสีเขียว.webp">
+      <img id="img-r17-8" src="ปะการัง ฟองน้ำ(แก้ดำ)/พุ่มสีเขียว.webp">
+      <img id="img-r17-9" src="ปะการัง ฟองน้ำ(แก้ดำ)/พุ่มสีเขียว.webp">
+      <img id="img-r17-10" src="ปะการัง ฟองน้ำ(แก้ดำ)/พุ่มสีเขียว.webp">
+      <img id="img-r17-11" src="ปะการัง ฟองน้ำ(แก้ดำ)/พุ่มสีเขียว.webp">
+      <img id="img-r17-12" src="นีโม่ส้ม.webp">
+      <img id="img-r17-13" src="ปะการังนิ่ง/ปะการังเดี่ยว.webp">
+      <img id="img-r17-14" src="นีโม่ส้ม.webp">
+      <img id="img-r17-15" src="นีโม่ส้ม.webp">
+    </div>
+    <div class="col-4 container-img-r18">
+      <img id="img-r18-1" src="ปะการังนิ่ง/หิน-03.webp">
+      <img id="img-r18-2" src="ปะการังนิ่ง/ปะการังโต๊ะ.webp">
+      <img id="img-r18-3" src="ปะการังนิ่ง/ปะการังโขด.webp">
+      <img id="img-r18-4" src="ปะการังนิ่ง/ปะการังเคลือบ.webp">
+      <img id="img-r18-5" src="ปะการังนิ่ง/ปะการังเคลือบ.webp">
+      <img id="img-r18-6" src="ปะการังนิ่ง/ปะการังเคลือบ.webp">
+      <img id="img-r18-7" src="ปะการังนิ่ง/ปะการังโต๊ะ.webp">
+      <img id="img-r18-8" src="ปะการังนิ่ง/หิน-03.webp">
+      <img id="img-r18-9" src="ปะการังนิ่ง/ปะการังเคลือบ.webp">
+      <img id="img-r18-10" src="ปะการังนิ่ง/ปะการังเคลือบ.webp">
+      <img id="img-r18-11" src="ปะการัง กัลปังหา + ใบไม้ ใหม่/กัลปังหา.webp">
+    </div>
+
+    <div class="col-4 container-img-l19">
+      <img id="img-l19-1" src="">
+    </div>
+    <div class="col-4 container-img-r19">
+      <img id="img-r19-1" src="ปะการังนิ่ง/หิน-02.webp">
+      <img id="img-r19-2" src="ปะการังนิ่ง/หิน-02.webp">
+      <img id="img-r19-3" src="ปะการัง ฟองน้ำ(แก้ดำ)/ปะการังดอกไม้.webp">
+      <img id="img-r19-4" src="ปะการัง ฟองน้ำ(แก้ดำ)/ปะการังดอกไม้.webp">
+      <img id="img-r19-5" src="ปะการัง ฟองน้ำ(แก้ดำ)/ปะการังดอกไม้.webp">
+      <img id="img-r19-6" src="หมึก.webp">
+      <div class="coralgreen">
+        <img id="img-r19-7" src="ปะการัง ฟองน้ำ(แก้ดำ)/พุ่มสีเขียว.webp">
+        <img id="img-r19-8" src="ปะการัง ฟองน้ำ(แก้ดำ)/พุ่มสีเขียว.webp">
+        <img id="img-r19-9" src="ปะการัง ฟองน้ำ(แก้ดำ)/พุ่มสีเขียว.webp">
+        <img id="img-r19-10" src="ปะการัง ฟองน้ำ(แก้ดำ)/พุ่มสีเขียว.webp">
+        <img id="img-r19-11" src="ปะการัง ฟองน้ำ(แก้ดำ)/พุ่มสีเขียว.webp">
+      </div>
+    </div>
+    <div class="col-12 end text-center">
+      <p>จัดทำโดย</p>
+      <a href="https://www.arch.kmitl.ac.th/"><img id="img-end-1" class="logo" src="ca.webp"></a><br>
+      <a href="https://www.it.kmitl.ac.th/"><img id="img-end-2" class="logo" src="it.webp"></a><br>
+      <a href="https://www.kmitl.ac.th/"><img id="img-end-3" class="logo" src="kmitl.png"></a>
+    </div>
+  </div>
+
+</body>
+
+</html>
+<script>
+  //<!--PRELOAD-->//
+  function start() {
+    window.scrollBy(0, (document.body.scrollHeight) * -1);
+  }
+  {
+    $(window).on('load', function () {
+      $(".loader").delay(500).fadeOut("slow");
+      $("#overlayer").delay(500).fadeOut("slow");
+    })
+  }
+
+  // Coral info popups
+  function showPopup(id) {
+    document.getElementById(id).style.display = "block";
+  }
+  function hidePopup(id) {
+    document.getElementById(id).style.display = "none";
+  }
+</script>
+
+
